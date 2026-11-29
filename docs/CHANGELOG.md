@@ -3,6 +3,13 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-11-29
+
+- **Featherless | deepseek/deepseek-r1-0528** gained ZDR eligibility between 2026-11-28 and 2026-11-29
+- **River | nvidia/nemotron-3.5-super-vl** gained ZDR eligibility between 2026-11-28 and 2026-11-29
+- **River | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-11-28 and 2026-11-29
+- **Fireworks | openai/gpt-oss-120b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-28 and 2026-11-29
+
 ## 2026-11-28
 
 - **NextBit | mistralai/mistral-nemo** gained ZDR eligibility between 2026-11-27 and 2026-11-28

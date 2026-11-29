@@ -42272,5 +42272,62 @@
   "variants_lost": [
    "Venice | qwen/qwen3-235b-a22b-thinking-2507"
   ]
+ },
+ {
+  "between": [
+   "2026-11-28T03:52:54Z",
+   "2026-11-29T03:53:03Z"
+  ],
+  "model_base": "deepseek/deepseek-r1-0528",
+  "provider": "Featherless",
+  "route_key": "Featherless | deepseek/deepseek-r1-0528",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | deepseek/deepseek-r1-0528"
+  ]
+ },
+ {
+  "between": [
+   "2026-11-28T03:52:54Z",
+   "2026-11-29T03:53:03Z"
+  ],
+  "model_base": "nvidia/nemotron-3.5-super-vl",
+  "provider": "River",
+  "route_key": "River | nvidia/nemotron-3.5-super-vl",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "River | nvidia/nemotron-3.5-super-vl-20261015"
+  ]
+ },
+ {
+  "between": [
+   "2026-11-28T03:52:54Z",
+   "2026-11-29T03:53:03Z"
+  ],
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "River",
+  "route_key": "River | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "River | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-11-28T03:52:54Z",
+   "2026-11-29T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "openai/gpt-oss-120b",
+  "provider": "Fireworks",
+  "route_key": "Fireworks | openai/gpt-oss-120b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Fireworks | openai/gpt-oss-120b"
+  ]
  }
 ]

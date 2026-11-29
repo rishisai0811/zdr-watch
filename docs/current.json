@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-11-28T03:52:54Z",
+ "captured_at": "2026-11-29T03:53:03Z",
  "source": "live",
- "route_count": 724,
+ "route_count": 726,
  "routes": [
   {
    "route_key": "AkashML | google/gemma-4-26b-a4b-it",
@@ -2785,6 +2785,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Featherless | deepseek/deepseek-r1-0528",
+   "provider": "Featherless",
+   "model_base": "deepseek/deepseek-r1-0528",
+   "variants": [
+    "Featherless | deepseek/deepseek-r1-0528"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Featherless | deepseek/deepseek-v3.2",
    "provider": "Featherless",
    "model_base": "deepseek/deepseek-v3.2",
@@ -2954,15 +2963,6 @@
    "model_base": "nvidia/nemotron-3.5-lightning",
    "variants": [
     "Fireworks | nvidia/nemotron-3.5-lightning-20260807"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Fireworks | openai/gpt-oss-120b",
-   "provider": "Fireworks",
-   "model_base": "openai/gpt-oss-120b",
-   "variants": [
-    "Fireworks | openai/gpt-oss-120b"
    ],
    "safety_retention": false
   },
@@ -5660,6 +5660,24 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "River | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "River | nvidia/nemotron-3.5-super-vl",
+   "provider": "River",
+   "model_base": "nvidia/nemotron-3.5-super-vl",
+   "variants": [
+    "River | nvidia/nemotron-3.5-super-vl-20261015"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "River | qwen/qwen3.8-27b",
+   "provider": "River",
+   "model_base": "qwen/qwen3.8-27b",
+   "variants": [
+    "River | qwen/qwen3.8-27b-20260814"
    ],
    "safety_retention": false
   },
