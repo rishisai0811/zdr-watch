@@ -3,6 +3,15 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-11-30
+
+- **Pearl Research | tencent/hy4-flash** gained ZDR eligibility between 2026-11-29 and 2026-11-30
+- **Tenstorrent | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-11-29 and 2026-11-30
+- **DeepInfra | nvidia/nemotron-3.5-content-safety** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-11-29 and 2026-11-30
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-29 and 2026-11-30
+- **Krea | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-29 and 2026-11-30
+- **Cloudflare | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-11-29 and 2026-11-30
+
 ## 2026-11-29
 
 - **Featherless | deepseek/deepseek-r1-0528** gained ZDR eligibility between 2026-11-28 and 2026-11-29
