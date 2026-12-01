@@ -3,6 +3,31 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-01
+
+- **Azure | cohere/rerank-4-fast** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Azure | cohere/rerank-4-pro** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Doubleword | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Featherless | inclusionai/ling-3.2-air** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Fireworks | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Krea | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Krea | z-ai/glm-5.3** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Liquid | liquid/d1.3-ultra** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Morph | nvidia/nemotron-3.5-asr-streaming-multilingual-0.6b** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Morph | nvidia/nemotron-3.5-transcribe** gained ZDR eligibility between 2026-11-30 and 2026-12-01
+- **Google | anthropic/claude-4.5-sonnet** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-11-30 and 2026-12-01
+- **Mistral | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **Morph | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **Morph | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **Morph | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **OpenInference | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **PrimaLabs | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **PrimeIntellect | moondream/moondream3-preview** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-11-30 and 2026-12-01
+- **PrimeIntellect | moondream/moondream3.1-9b-a2b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-11-30 and 2026-12-01
+- **Venice | tencent/hy4-preview** dropped from the ZDR list (provider did not serve the model at check time) between 2026-11-30 and 2026-12-01
+- **Nebius | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-11-30 and 2026-12-01
+- **OpenInference | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-11-30 and 2026-12-01
+
 ## 2026-11-30
 
 - **Pearl Research | tencent/hy4-flash** gained ZDR eligibility between 2026-11-29 and 2026-11-30
