@@ -3,6 +3,22 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-02
+
+- **Amazon Bedrock | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **BaseTen | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **Morph | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **OpenInference | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **Pearl Research | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **PrimeIntellect | qwen/qwen3-embedding-4b** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **PrimeIntellect | qwen/qwen3-embedding-8b** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **ScaleDown | scaledown/toolcall:free** gained ZDR eligibility between 2026-12-01 and 2026-12-02
+- **DeepInfra | sao10k/l3-lunaris-8b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-01 and 2026-12-02
+- **DeepInfra | sao10k/l3.1-euryale-70b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-01 and 2026-12-02
+- **Fireworks | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-01 and 2026-12-02
+- **OpenInference | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-01 and 2026-12-02
+- **Tenstorrent | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-01 and 2026-12-02
+
 ## 2026-12-01
 
 - **Azure | cohere/rerank-4-fast** gained ZDR eligibility between 2026-11-30 and 2026-12-01
