@@ -3,6 +3,32 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-03
+
+- **BaseTen | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Crusoe | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Featherless | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Friendli | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Friendli | z-ai/glm-5.2** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Friendli | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Friendli | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Friendli | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Inferact vLLM | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **InferenceNet | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Io Net | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Modal | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Near AI | deepseek/deepseek-v4.1-flash:tee** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Near AI | z-ai/glm-5.3-flash:tee** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Pareto Inference | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Pareto Inference | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Pareto Inference | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Pareto Inference | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **PrimeIntellect | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Reka | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-02 and 2026-12-03
+- **Io Net | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-02 and 2026-12-03
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-02 and 2026-12-03
+- **Krea | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-02 and 2026-12-03
+
 ## 2026-12-02
 
 - **Amazon Bedrock | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-01 and 2026-12-02
