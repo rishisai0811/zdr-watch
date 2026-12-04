@@ -3,6 +3,78 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-04
+
+- **Amazon Bedrock | amazon/rerank-v1** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **Amazon Bedrock | cohere/embed-english-v3.0** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **Amazon Bedrock | cohere/embed-multilingual-v3.0** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **Amazon Bedrock | cohere/embed-v4.0** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **Azure | microsoft/mai-transcribe-2.5** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **OpenAI | openai/gpt-4.1-2025-04-14** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4.1-mini-2025-04-14** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4o** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4o-2024-08-06** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4o-2024-11-20** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4o-mini** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-4o-mini-2024-07-18** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5-2025-08-07** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5-mini-2025-08-07** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5-nano-2025-08-07** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5-pro-2025-10-06** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.1** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.2** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.2-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.3-codex** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.4** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.4-mini** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.4-nano** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.4-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.5** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.5-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-luna** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-luna-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-sol** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-sol-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-terra** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-5.6-terra-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-astra** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-astra-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-luna** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-luna-decisions** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-luna-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-sol** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6-sol-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.1-sol** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.1-sol-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.1-terra** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.1-terra-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.2-astra** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.2-astra-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.2-sol** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-6.2-sol-pro** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/gpt-chat-latest** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/o3-2025-04-16** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **OpenAI | openai/o3-pro-2025-06-10** gained ZDR eligibility between 2026-12-03 and 2026-12-04 [safety-retention]
+- **Together | stepfun/step-5** gained ZDR eligibility between 2026-12-03 and 2026-12-04
+- **Decart | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **DeepInfra | ibm-granite/granite-4.2-8b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **Featherless | deepseek/deepseek-chat-v3-0324** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **Featherless | deepseek/deepseek-r1-0528** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **Featherless | stepfun/step-5-preview** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-03 and 2026-12-04
+- **Featherless | tngtech/deepseek-r1t2-chimera** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-03 and 2026-12-04
+- **ModelRun | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | google/gemma-4-31b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | meta/muse-glimmer-30b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | nvidia/nemotron-3.5-lightning** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **ModelRun | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **PrimeIntellect | ricursiveai/ripple-65b-preview** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **Upstage | upstage/solar-mini4** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-03 and 2026-12-04
+- **Wafer | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-03 and 2026-12-04
+- **Pearl Research | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-03 and 2026-12-04
+- **Wafer | deepseek/deepseek-v4-flash** changed endpoint variants between 2026-12-03 and 2026-12-04
+
 ## 2026-12-03
 
 - **BaseTen | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-02 and 2026-12-03

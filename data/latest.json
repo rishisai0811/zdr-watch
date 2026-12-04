@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-03T03:53:10Z",
+ "captured_at": "2026-12-04T03:53:22Z",
  "source": "live",
- "route_count": 745,
+ "route_count": 780,
  "routes": [
   {
    "route_key": "AkashML | google/gemma-4-26b-a4b-it",
@@ -126,6 +126,15 @@
    "model_base": "amazon/nova-pro-v1",
    "variants": [
     "Amazon Bedrock | amazon/nova-pro-v1"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | amazon/rerank-v1",
+   "provider": "Amazon Bedrock",
+   "model_base": "amazon/rerank-v1",
+   "variants": [
+    "Amazon Bedrock | amazon/rerank-v1-20261203"
    ],
    "safety_retention": false
   },
@@ -270,6 +279,33 @@
    "model_base": "anthropic/claude-sonnet-5.5",
    "variants": [
     "Amazon Bedrock | anthropic/claude-sonnet-5.5-20260928"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | cohere/embed-english-v3.0",
+   "provider": "Amazon Bedrock",
+   "model_base": "cohere/embed-english-v3.0",
+   "variants": [
+    "Amazon Bedrock | cohere/embed-english-v3.0-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | cohere/embed-multilingual-v3.0",
+   "provider": "Amazon Bedrock",
+   "model_base": "cohere/embed-multilingual-v3.0",
+   "variants": [
+    "Amazon Bedrock | cohere/embed-multilingual-v3.0-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | cohere/embed-v4.0",
+   "provider": "Amazon Bedrock",
+   "model_base": "cohere/embed-v4.0",
+   "variants": [
+    "Amazon Bedrock | cohere/embed-v4.0"
    ],
    "safety_retention": false
   },
@@ -522,6 +558,15 @@
    "model_base": "microsoft/mai-transcribe-2",
    "variants": [
     "Azure | microsoft/mai-transcribe-2-20260903"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Azure | microsoft/mai-transcribe-2.5",
+   "provider": "Azure",
+   "model_base": "microsoft/mai-transcribe-2.5",
+   "variants": [
+    "Azure | microsoft/mai-transcribe-2.5-20261203"
    ],
    "safety_retention": false
   },
@@ -1646,15 +1691,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Decart | moonshotai/kimi-k3.1-pro",
-   "provider": "Decart",
-   "model_base": "moonshotai/kimi-k3.1-pro",
-   "variants": [
-    "Decart | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Decart | z-ai/glm-5.3",
    "provider": "Decart",
    "model_base": "z-ai/glm-5.3",
@@ -1843,15 +1879,6 @@
    "model_base": "hexgrad/kokoro-82m",
    "variants": [
     "DeepInfra | hexgrad/kokoro-82m"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "DeepInfra | ibm-granite/granite-4.2-8b",
-   "provider": "DeepInfra",
-   "model_base": "ibm-granite/granite-4.2-8b",
-   "variants": [
-    "DeepInfra | ibm-granite/granite-4.2-8b-20260831"
    ],
    "safety_retention": false
   },
@@ -2820,24 +2847,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Featherless | deepseek/deepseek-chat-v3-0324",
-   "provider": "Featherless",
-   "model_base": "deepseek/deepseek-chat-v3-0324",
-   "variants": [
-    "Featherless | deepseek/deepseek-chat-v3-0324"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Featherless | deepseek/deepseek-r1-0528",
-   "provider": "Featherless",
-   "model_base": "deepseek/deepseek-r1-0528",
-   "variants": [
-    "Featherless | deepseek/deepseek-r1-0528"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Featherless | deepseek/deepseek-v3.2",
    "provider": "Featherless",
    "model_base": "deepseek/deepseek-v3.2",
@@ -2880,24 +2889,6 @@
    "model_base": "qwen/qwen3.8-flash",
    "variants": [
     "Featherless | qwen/qwen3.8-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Featherless | stepfun/step-5-preview",
-   "provider": "Featherless",
-   "model_base": "stepfun/step-5-preview",
-   "variants": [
-    "Featherless | stepfun/step-5-preview-20261008"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Featherless | tngtech/deepseek-r1t2-chimera",
-   "provider": "Featherless",
-   "model_base": "tngtech/deepseek-r1t2-chimera",
-   "variants": [
-    "Featherless | tngtech/deepseek-r1t2-chimera"
    ],
    "safety_retention": false
   },
@@ -4340,69 +4331,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "ModelRun | deepseek/deepseek-v4.1-flash",
-   "provider": "ModelRun",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "ModelRun | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | google/gemma-4-31b-it",
-   "provider": "ModelRun",
-   "model_base": "google/gemma-4-31b-it",
-   "variants": [
-    "ModelRun | google/gemma-4-31b-it-20260402"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | meta/muse-glimmer-30b",
-   "provider": "ModelRun",
-   "model_base": "meta/muse-glimmer-30b",
-   "variants": [
-    "ModelRun | meta/muse-glimmer-30b-20260810"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | minimax/minimax-m3.1-flash",
-   "provider": "ModelRun",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "ModelRun | minimax/minimax-m3.1-flash-20261019"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | nvidia/nemotron-3.5-lightning",
-   "provider": "ModelRun",
-   "model_base": "nvidia/nemotron-3.5-lightning",
-   "variants": [
-    "ModelRun | nvidia/nemotron-3.5-lightning-20260807"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | qwen/qwen3.8-27b",
-   "provider": "ModelRun",
-   "model_base": "qwen/qwen3.8-27b",
-   "variants": [
-    "ModelRun | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "ModelRun | z-ai/glm-5.3",
-   "provider": "ModelRun",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "ModelRun | z-ai/glm-5.3-20260816"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Morph | amazon/ergo-1.0",
    "provider": "Morph",
    "model_base": "amazon/ergo-1.0",
@@ -4770,6 +4698,411 @@
     "NextBit | qwen/qwen3-14b-04-28"
    ],
    "safety_retention": false
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4.1-2025-04-14",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4.1-2025-04-14",
+   "variants": [
+    "OpenAI | openai/gpt-4.1-2025-04-14"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4.1-mini-2025-04-14",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4.1-mini-2025-04-14",
+   "variants": [
+    "OpenAI | openai/gpt-4.1-mini-2025-04-14"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4o",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4o",
+   "variants": [
+    "OpenAI | openai/gpt-4o"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4o-2024-08-06",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4o-2024-08-06",
+   "variants": [
+    "OpenAI | openai/gpt-4o-2024-08-06"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4o-2024-11-20",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4o-2024-11-20",
+   "variants": [
+    "OpenAI | openai/gpt-4o-2024-11-20"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4o-mini",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4o-mini",
+   "variants": [
+    "OpenAI | openai/gpt-4o-mini"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-4o-mini-2024-07-18",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-4o-mini-2024-07-18",
+   "variants": [
+    "OpenAI | openai/gpt-4o-mini-2024-07-18"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5-2025-08-07",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5-2025-08-07",
+   "variants": [
+    "OpenAI | openai/gpt-5-2025-08-07"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5-mini-2025-08-07",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5-mini-2025-08-07",
+   "variants": [
+    "OpenAI | openai/gpt-5-mini-2025-08-07"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5-nano-2025-08-07",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5-nano-2025-08-07",
+   "variants": [
+    "OpenAI | openai/gpt-5-nano-2025-08-07"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5-pro-2025-10-06",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5-pro-2025-10-06",
+   "variants": [
+    "OpenAI | openai/gpt-5-pro-2025-10-06"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.1",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.1",
+   "variants": [
+    "OpenAI | openai/gpt-5.1-20251113"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.2",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.2",
+   "variants": [
+    "OpenAI | openai/gpt-5.2-20251211"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.2-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.2-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.2-pro-20251211"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.3-codex",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.3-codex",
+   "variants": [
+    "OpenAI | openai/gpt-5.3-codex-20260224"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.4",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.4",
+   "variants": [
+    "OpenAI | openai/gpt-5.4-20260305"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.4-mini",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.4-mini",
+   "variants": [
+    "OpenAI | openai/gpt-5.4-mini-20260317"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.4-nano",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.4-nano",
+   "variants": [
+    "OpenAI | openai/gpt-5.4-nano-20260317"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.4-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.4-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.4-pro-20260305"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.5",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.5",
+   "variants": [
+    "OpenAI | openai/gpt-5.5-20260423"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.5-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.5-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.5-pro-20260423"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-luna",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-luna",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-luna-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-luna-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-luna-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-luna-pro-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-sol",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-sol",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-sol-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-sol-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-sol-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-sol-pro-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-terra",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-terra",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-terra-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-5.6-terra-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-5.6-terra-pro",
+   "variants": [
+    "OpenAI | openai/gpt-5.6-terra-pro-20260709"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-astra",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-astra",
+   "variants": [
+    "OpenAI | openai/gpt-6-astra-20260903"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-astra-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-astra-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6-astra-pro-20260903"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-luna",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-luna",
+   "variants": [
+    "OpenAI | openai/gpt-6-luna-20260922"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-luna-decisions",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-luna-decisions",
+   "variants": [
+    "OpenAI | openai/gpt-6-luna-decisions-20261006"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-luna-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-luna-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6-luna-pro-20260922"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-sol",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-sol",
+   "variants": [
+    "OpenAI | openai/gpt-6-sol-20260922"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6-sol-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6-sol-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6-sol-pro-20260922"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.1-sol",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.1-sol",
+   "variants": [
+    "OpenAI | openai/gpt-6.1-sol-20260929"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.1-sol-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.1-sol-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6.1-sol-pro-20260929"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.1-terra",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.1-terra",
+   "variants": [
+    "OpenAI | openai/gpt-6.1-terra-20261026"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.1-terra-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.1-terra-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6.1-terra-pro-20261026"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.2-astra",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.2-astra",
+   "variants": [
+    "OpenAI | openai/gpt-6.2-astra-20261117"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.2-astra-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.2-astra-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6.2-astra-pro-20261117"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.2-sol",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.2-sol",
+   "variants": [
+    "OpenAI | openai/gpt-6.2-sol-20261117"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-6.2-sol-pro",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-6.2-sol-pro",
+   "variants": [
+    "OpenAI | openai/gpt-6.2-sol-pro-20261117"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/gpt-chat-latest",
+   "provider": "OpenAI",
+   "model_base": "openai/gpt-chat-latest",
+   "variants": [
+    "OpenAI | openai/gpt-chat-latest-20260505"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/o3-2025-04-16",
+   "provider": "OpenAI",
+   "model_base": "openai/o3-2025-04-16",
+   "variants": [
+    "OpenAI | openai/o3-2025-04-16"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "OpenAI | openai/o3-pro-2025-06-10",
+   "provider": "OpenAI",
+   "model_base": "openai/o3-pro-2025-06-10",
+   "variants": [
+    "OpenAI | openai/o3-pro-2025-06-10"
+   ],
+   "safety_retention": true
   },
   {
    "route_key": "OpenInference | google/gemma-4-31b-it",
@@ -5210,6 +5543,7 @@
    "provider": "Pearl Research",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
+    "Pearl Research | deepseek/deepseek-v4.1-flash-20260910",
     "Pearl Research | deepseek/deepseek-v4.1-flash-20261017"
    ],
    "safety_retention": false
@@ -5589,15 +5923,6 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "PrimeIntellect | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "PrimeIntellect | ricursiveai/ripple-65b-preview",
-   "provider": "PrimeIntellect",
-   "model_base": "ricursiveai/ripple-65b-preview",
-   "variants": [
-    "PrimeIntellect | ricursiveai/ripple-65b-preview-20261104"
    ],
    "safety_retention": false
   },
@@ -6211,6 +6536,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Together | stepfun/step-5",
+   "provider": "Together",
+   "model_base": "stepfun/step-5",
+   "variants": [
+    "Together | stepfun/step-5-20261130"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Together | tencent/hy4",
    "provider": "Together",
    "model_base": "tencent/hy4",
@@ -6315,15 +6649,6 @@
    "model_base": "upstage/solar-mini-4-5",
    "variants": [
     "Upstage | upstage/solar-mini-4-5-20261125"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Upstage | upstage/solar-mini4",
-   "provider": "Upstage",
-   "model_base": "upstage/solar-mini4",
-   "variants": [
-    "Upstage | upstage/solar-mini4-20260922"
    ],
    "safety_retention": false
   },
@@ -6596,7 +6921,6 @@
    "provider": "Wafer",
    "model_base": "deepseek/deepseek-v4-flash",
    "variants": [
-    "Wafer | deepseek/deepseek-v4-flash-20260423",
     "Wafer | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
@@ -6617,15 +6941,6 @@
    "variants": [
     "Wafer | deepseek/deepseek-v4.1-flash-20260910",
     "Wafer | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Wafer | minimax/minimax-m3.1-flash",
-   "provider": "Wafer",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "Wafer | minimax/minimax-m3.1-flash-20261019"
    ],
    "safety_retention": false
   },
