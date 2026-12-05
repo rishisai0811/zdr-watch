@@ -3,6 +3,33 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-05
+
+- **AkashML | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **AkashML | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Featherless | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Featherless | tngtech/deepseek-r1t2-chimera** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Krea | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Krea | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Makora | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Morph | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Particle AI | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **PrimaLabs | nvidia/nemotron-3.5-super-vl** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **PrimeIntellect | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Relace | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Venice | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-04 and 2026-12-05
+- **Mancer 2 | anthracite-org/magnum-v4-72b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | gryphe/mythomax-l2-13b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | mancer/weaver** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | openai/gpt-oss-120b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | undi95/remm-slerp-l2-13b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-04 and 2026-12-05
+- **Mancer 2 | z-ai/glm-4.7** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **River | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-04 and 2026-12-05
+- **Pearl Research | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-04 and 2026-12-05
+
 ## 2026-12-04
 
 - **Amazon Bedrock | amazon/rerank-v1** gained ZDR eligibility between 2026-12-03 and 2026-12-04

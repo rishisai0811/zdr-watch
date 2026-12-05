@@ -44228,5 +44228,352 @@
   "variants_lost": [
    "Wafer | deepseek/deepseek-v4-flash-20260423"
   ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "amazon/ergo-1.0",
+  "provider": "AkashML",
+  "route_key": "AkashML | amazon/ergo-1.0",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "AkashML | amazon/ergo-1.0-20261201"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "AkashML",
+  "route_key": "AkashML | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "AkashML | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Featherless",
+  "route_key": "Featherless | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "tngtech/deepseek-r1t2-chimera",
+  "provider": "Featherless",
+  "route_key": "Featherless | tngtech/deepseek-r1t2-chimera",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | tngtech/deepseek-r1t2-chimera"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Krea",
+  "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Krea | deepseek/deepseek-v4.1-flash-20261017"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "z-ai/glm-5.3",
+  "provider": "Krea",
+  "route_key": "Krea | z-ai/glm-5.3",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Krea | z-ai/glm-5.3-20260816"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Makora",
+  "route_key": "Makora | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Makora | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Morph",
+  "route_key": "Morph | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Morph | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "Particle AI",
+  "route_key": "Particle AI | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Particle AI | moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "nvidia/nemotron-3.5-super-vl",
+  "provider": "PrimaLabs",
+  "route_key": "PrimaLabs | nvidia/nemotron-3.5-super-vl",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "PrimaLabs | nvidia/nemotron-3.5-super-vl-20261015"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "PrimeIntellect",
+  "route_key": "PrimeIntellect | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "PrimeIntellect | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "amazon/ergo-1.0",
+  "provider": "Relace",
+  "route_key": "Relace | amazon/ergo-1.0",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Relace | amazon/ergo-1.0-20261201"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Venice | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "anthracite-org/magnum-v4-72b",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | anthracite-org/magnum-v4-72b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | anthracite-org/magnum-v4-72b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4-flash",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | deepseek/deepseek-v4-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | deepseek/deepseek-v4-flash-20260423",
+   "Mancer 2 | deepseek/deepseek-v4-flash-20260731"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | deepseek/deepseek-v4.1-flash-20260910"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "gryphe/mythomax-l2-13b",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | gryphe/mythomax-l2-13b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | gryphe/mythomax-l2-13b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "mancer/weaver",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | mancer/weaver",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | mancer/weaver"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "openai/gpt-oss-120b",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | openai/gpt-oss-120b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | openai/gpt-oss-120b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "undi95/remm-slerp-l2-13b",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | undi95/remm-slerp-l2-13b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | undi95/remm-slerp-l2-13b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-4.7",
+  "provider": "Mancer 2",
+  "route_key": "Mancer 2 | z-ai/glm-4.7",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Mancer 2 | z-ai/glm-4.7-20251222"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.3",
+  "provider": "River",
+  "route_key": "River | z-ai/glm-5.3",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "River | z-ai/glm-5.3-20260816"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-04T03:53:22Z",
+   "2026-12-05T03:53:26Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Pearl Research",
+  "route_key": "Pearl Research | deepseek/deepseek-v4.1-flash",
+  "type": "variants_changed",
+  "variants_gained": [],
+  "variants_lost": [
+   "Pearl Research | deepseek/deepseek-v4.1-flash-20260910"
+  ]
  }
 ]

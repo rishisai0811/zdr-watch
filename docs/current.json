@@ -1,8 +1,17 @@
 {
- "captured_at": "2026-12-04T03:53:22Z",
+ "captured_at": "2026-12-05T03:53:26Z",
  "source": "live",
- "route_count": 780,
+ "route_count": 783,
  "routes": [
+  {
+   "route_key": "AkashML | amazon/ergo-1.0",
+   "provider": "AkashML",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "AkashML | amazon/ergo-1.0-20261201"
+   ],
+   "safety_retention": false
+  },
   {
    "route_key": "AkashML | google/gemma-4-26b-a4b-it",
    "provider": "AkashML",
@@ -63,6 +72,15 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "AkashML | qwen/qwen3.8-27b-20260814"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "AkashML | qwen/qwen4-35b-a3b",
+   "provider": "AkashML",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "AkashML | qwen/qwen4-35b-a3b-20261203"
    ],
    "safety_retention": false
   },
@@ -2893,6 +2911,24 @@
    "safety_retention": false
   },
   {
+   "route_key": "Featherless | qwen/qwen4-35b-a3b",
+   "provider": "Featherless",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Featherless | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Featherless | tngtech/deepseek-r1t2-chimera",
+   "provider": "Featherless",
+   "model_base": "tngtech/deepseek-r1t2-chimera",
+   "variants": [
+    "Featherless | tngtech/deepseek-r1t2-chimera"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Featherless | xiaomi/mimo-v2.6-flash",
    "provider": "Featherless",
    "model_base": "xiaomi/mimo-v2.6-flash",
@@ -3779,6 +3815,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+   "provider": "Krea",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Krea | deepseek/deepseek-v4.1-flash-20261017"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Krea | krea/k3-edit",
    "provider": "Krea",
    "model_base": "krea/k3-edit",
@@ -3811,6 +3856,15 @@
    "model_base": "krea/krea-2-medium-turbo",
    "variants": [
     "Krea | krea/krea-2-medium-turbo-20260720"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Krea | z-ai/glm-5.3",
+   "provider": "Krea",
+   "model_base": "z-ai/glm-5.3",
+   "variants": [
+    "Krea | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -3906,6 +3960,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Makora | qwen/qwen4-35b-a3b",
+   "provider": "Makora",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Makora | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Makora | xiaomi/mimo-v2.6-flash",
    "provider": "Makora",
    "model_base": "xiaomi/mimo-v2.6-flash",
@@ -3929,88 +3992,6 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Makora | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | anthracite-org/magnum-v4-72b",
-   "provider": "Mancer 2",
-   "model_base": "anthracite-org/magnum-v4-72b",
-   "variants": [
-    "Mancer 2 | anthracite-org/magnum-v4-72b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | deepseek/deepseek-v4-flash",
-   "provider": "Mancer 2",
-   "model_base": "deepseek/deepseek-v4-flash",
-   "variants": [
-    "Mancer 2 | deepseek/deepseek-v4-flash-20260423",
-    "Mancer 2 | deepseek/deepseek-v4-flash-20260731"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | deepseek/deepseek-v4.1-flash",
-   "provider": "Mancer 2",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "Mancer 2 | deepseek/deepseek-v4.1-flash-20260910"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | gryphe/mythomax-l2-13b",
-   "provider": "Mancer 2",
-   "model_base": "gryphe/mythomax-l2-13b",
-   "variants": [
-    "Mancer 2 | gryphe/mythomax-l2-13b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | mancer/weaver",
-   "provider": "Mancer 2",
-   "model_base": "mancer/weaver",
-   "variants": [
-    "Mancer 2 | mancer/weaver"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | openai/gpt-oss-120b",
-   "provider": "Mancer 2",
-   "model_base": "openai/gpt-oss-120b",
-   "variants": [
-    "Mancer 2 | openai/gpt-oss-120b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | qwen/qwen3.8-27b",
-   "provider": "Mancer 2",
-   "model_base": "qwen/qwen3.8-27b",
-   "variants": [
-    "Mancer 2 | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | undi95/remm-slerp-l2-13b",
-   "provider": "Mancer 2",
-   "model_base": "undi95/remm-slerp-l2-13b",
-   "variants": [
-    "Mancer 2 | undi95/remm-slerp-l2-13b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mancer 2 | z-ai/glm-4.7",
-   "provider": "Mancer 2",
-   "model_base": "z-ai/glm-4.7",
-   "variants": [
-    "Mancer 2 | z-ai/glm-4.7-20251222"
    ],
    "safety_retention": false
   },
@@ -4399,6 +4380,15 @@
    "model_base": "nvidia/nemotron-3.5-transcribe",
    "variants": [
     "Morph | nvidia/nemotron-3.5-transcribe-20261028"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Morph | qwen/qwen4-35b-a3b",
+   "provider": "Morph",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Morph | qwen/qwen4-35b-a3b-20261203"
    ],
    "safety_retention": false
   },
@@ -5512,6 +5502,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Particle AI | moonshotai/kimi-k3.1-pro",
+   "provider": "Particle AI",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Particle AI | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Particle AI | particle-ai/particle-1",
    "provider": "Particle AI",
    "model_base": "particle-ai/particle-1",
@@ -5543,7 +5542,6 @@
    "provider": "Pearl Research",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Pearl Research | deepseek/deepseek-v4.1-flash-20260910",
     "Pearl Research | deepseek/deepseek-v4.1-flash-20261017"
    ],
    "safety_retention": false
@@ -5725,6 +5723,15 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "PrimaLabs | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "PrimaLabs | nvidia/nemotron-3.5-super-vl",
+   "provider": "PrimaLabs",
+   "model_base": "nvidia/nemotron-3.5-super-vl",
+   "variants": [
+    "PrimaLabs | nvidia/nemotron-3.5-super-vl-20261015"
    ],
    "safety_retention": false
   },
@@ -5927,6 +5934,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "PrimeIntellect | qwen/qwen4-35b-a3b",
+   "provider": "PrimeIntellect",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "PrimeIntellect | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "PrimeIntellect | thinkingmachines/inkling-2-mini",
    "provider": "PrimeIntellect",
    "model_base": "thinkingmachines/inkling-2-mini",
@@ -6032,6 +6048,15 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Reka | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Relace | amazon/ergo-1.0",
+   "provider": "Relace",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "Relace | amazon/ergo-1.0-20261201"
    ],
    "safety_retention": false
   },
@@ -6171,15 +6196,6 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "River | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "River | z-ai/glm-5.3",
-   "provider": "River",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "River | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -6850,6 +6866,15 @@
    "model_base": "qwen/qwen3.8-2.4t-a95b",
    "variants": [
     "Venice | qwen/qwen3.8-2.4t-a95b-20260812"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Venice | qwen/qwen4-35b-a3b",
+   "provider": "Venice",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Venice | qwen/qwen4-35b-a3b-20261203"
    ],
    "safety_retention": false
   },
