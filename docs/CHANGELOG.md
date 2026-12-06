@@ -3,6 +3,26 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-06
+
+- **Makora | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-05 and 2026-12-06
+- **PrimaLabs | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-05 and 2026-12-06
+- **Relace | thinkingmachines/inkling-2-mini** gained ZDR eligibility between 2026-12-05 and 2026-12-06
+- **Venice | minimax/minimax-m3.1-flash** gained ZDR eligibility between 2026-12-05 and 2026-12-06
+- **Wafer | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-05 and 2026-12-06
+- **Azure | openai/gpt-3.5-turbo-0613** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Azure | openai/gpt-3.5-turbo-16k** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Azure | openai/gpt-4** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Featherless | deepseek/deepseek-v3.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-05 and 2026-12-06
+- **Featherless | qwen/qwen3.8-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-05 and 2026-12-06
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-05 and 2026-12-06
+- **Krea | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-05 and 2026-12-06
+- **Mistral | mistralai/devstral-2512** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Mistral | mistralai/mistral-large-2407** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Mistral | mistralai/mistral-nemo** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-05 and 2026-12-06
+- **Mistral | mistralai/mistral-saba-2502** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+- **Mistral | mistralai/mixtral-8x22b-instruct** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-05 and 2026-12-06
+
 ## 2026-12-05
 
 - **AkashML | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-04 and 2026-12-05

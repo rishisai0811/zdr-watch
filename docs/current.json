@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-05T03:53:26Z",
+ "captured_at": "2026-12-06T03:52:56Z",
  "source": "live",
- "route_count": 783,
+ "route_count": 776,
  "routes": [
   {
    "route_key": "AkashML | amazon/ergo-1.0",
@@ -639,33 +639,6 @@
    "model_base": "microsoft/microsoft-decision-1.1",
    "variants": [
     "Azure | microsoft/microsoft-decision-1.1-20261117"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Azure | openai/gpt-3.5-turbo-0613",
-   "provider": "Azure",
-   "model_base": "openai/gpt-3.5-turbo-0613",
-   "variants": [
-    "Azure | openai/gpt-3.5-turbo-0613"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Azure | openai/gpt-3.5-turbo-16k",
-   "provider": "Azure",
-   "model_base": "openai/gpt-3.5-turbo-16k",
-   "variants": [
-    "Azure | openai/gpt-3.5-turbo-16k"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Azure | openai/gpt-4",
-   "provider": "Azure",
-   "model_base": "openai/gpt-4",
-   "variants": [
-    "Azure | openai/gpt-4"
    ],
    "safety_retention": false
   },
@@ -2865,15 +2838,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Featherless | deepseek/deepseek-v3.2",
-   "provider": "Featherless",
-   "model_base": "deepseek/deepseek-v3.2",
-   "variants": [
-    "Featherless | deepseek/deepseek-v3.2-20251201"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Featherless | deepseek/deepseek-v4-flash",
    "provider": "Featherless",
    "model_base": "deepseek/deepseek-v4-flash",
@@ -2898,15 +2862,6 @@
    "model_base": "inclusionai/ling-3.2-air",
    "variants": [
     "Featherless | inclusionai/ling-3.2-air-20261125"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Featherless | qwen/qwen3.8-flash",
-   "provider": "Featherless",
-   "model_base": "qwen/qwen3.8-flash",
-   "variants": [
-    "Featherless | qwen/qwen3.8-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -3815,15 +3770,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
-   "provider": "Krea",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "Krea | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Krea | krea/k3-edit",
    "provider": "Krea",
    "model_base": "krea/k3-edit",
@@ -3856,15 +3802,6 @@
    "model_base": "krea/krea-2-medium-turbo",
    "variants": [
     "Krea | krea/krea-2-medium-turbo-20260720"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Krea | z-ai/glm-5.3",
-   "provider": "Krea",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "Krea | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -3938,6 +3875,15 @@
    "model_base": "google/gemma-4-26b-a4b-it",
    "variants": [
     "Makora | google/gemma-4-26b-a4b-it-20260403"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Makora | google/gemma-4-31b-it",
+   "provider": "Makora",
+   "model_base": "google/gemma-4-31b-it",
+   "variants": [
+    "Makora | google/gemma-4-31b-it-20260402"
    ],
    "safety_retention": false
   },
@@ -4023,15 +3969,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Mistral | mistralai/devstral-2512",
-   "provider": "Mistral",
-   "model_base": "mistralai/devstral-2512",
-   "variants": [
-    "Mistral | mistralai/devstral-2512"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Mistral | mistralai/ministral-14b-2512",
    "provider": "Mistral",
    "model_base": "mistralai/ministral-14b-2512",
@@ -4068,15 +4005,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Mistral | mistralai/mistral-large-2407",
-   "provider": "Mistral",
-   "model_base": "mistralai/mistral-large-2407",
-   "variants": [
-    "Mistral | mistralai/mistral-large-2407"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Mistral | mistralai/mistral-large-2512",
    "provider": "Mistral",
    "model_base": "mistralai/mistral-large-2512",
@@ -4104,38 +4032,11 @@
    "safety_retention": false
   },
   {
-   "route_key": "Mistral | mistralai/mistral-nemo",
-   "provider": "Mistral",
-   "model_base": "mistralai/mistral-nemo",
-   "variants": [
-    "Mistral | mistralai/mistral-nemo"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mistral | mistralai/mistral-saba-2502",
-   "provider": "Mistral",
-   "model_base": "mistralai/mistral-saba-2502",
-   "variants": [
-    "Mistral | mistralai/mistral-saba-2502"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Mistral | mistralai/mistral-small-2603",
    "provider": "Mistral",
    "model_base": "mistralai/mistral-small-2603",
    "variants": [
     "Mistral | mistralai/mistral-small-2603"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mistral | mistralai/mixtral-8x22b-instruct",
-   "provider": "Mistral",
-   "model_base": "mistralai/mixtral-8x22b-instruct",
-   "variants": [
-    "Mistral | mistralai/mixtral-8x22b-instruct"
    ],
    "safety_retention": false
   },
@@ -5709,6 +5610,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "PrimaLabs | amazon/ergo-1.0",
+   "provider": "PrimaLabs",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "PrimaLabs | amazon/ergo-1.0-20261201"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "PrimaLabs | deepseek/deepseek-v4.1-flash",
    "provider": "PrimaLabs",
    "model_base": "deepseek/deepseek-v4.1-flash",
@@ -6123,6 +6033,15 @@
    "model_base": "relace/relace-search",
    "variants": [
     "Relace | relace/relace-search-20251208"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Relace | thinkingmachines/inkling-2-mini",
+   "provider": "Relace",
+   "model_base": "thinkingmachines/inkling-2-mini",
+   "variants": [
+    "Relace | thinkingmachines/inkling-2-mini-20261120"
    ],
    "safety_retention": false
   },
@@ -6744,6 +6663,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Venice | minimax/minimax-m3.1-flash",
+   "provider": "Venice",
+   "model_base": "minimax/minimax-m3.1-flash",
+   "variants": [
+    "Venice | minimax/minimax-m3.1-flash-20261019"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Venice | mistralai/mistral-small-3.2-24b-instruct-2506",
    "provider": "Venice",
    "model_base": "mistralai/mistral-small-3.2-24b-instruct-2506",
@@ -6938,6 +6866,15 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Venice | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Wafer | amazon/ergo-1.0",
+   "provider": "Wafer",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "Wafer | amazon/ergo-1.0-20261201"
    ],
    "safety_retention": false
   },
