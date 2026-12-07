@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-06T03:52:56Z",
+ "captured_at": "2026-12-07T03:53:03Z",
  "source": "live",
- "route_count": 776,
+ "route_count": 777,
  "routes": [
   {
    "route_key": "AkashML | amazon/ergo-1.0",
@@ -2834,6 +2834,15 @@
    "model_base": "amazon/ergo-1.0",
    "variants": [
     "Featherless | amazon/ergo-1.0-20261201"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Featherless | deepseek/deepseek-v3.2",
+   "provider": "Featherless",
+   "model_base": "deepseek/deepseek-v3.2",
+   "variants": [
+    "Featherless | deepseek/deepseek-v3.2-20251201"
    ],
    "safety_retention": false
   },

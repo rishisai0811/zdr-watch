@@ -44825,5 +44825,19 @@
   "variants_lost": [
    "Mistral | mistralai/mixtral-8x22b-instruct"
   ]
+ },
+ {
+  "between": [
+   "2026-12-06T03:52:56Z",
+   "2026-12-07T03:53:03Z"
+  ],
+  "model_base": "deepseek/deepseek-v3.2",
+  "provider": "Featherless",
+  "route_key": "Featherless | deepseek/deepseek-v3.2",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | deepseek/deepseek-v3.2-20251201"
+  ]
  }
 ]

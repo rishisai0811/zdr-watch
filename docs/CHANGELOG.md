@@ -3,6 +3,10 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-07
+
+- **Featherless | deepseek/deepseek-v3.2** gained ZDR eligibility between 2026-12-06 and 2026-12-07
+
 ## 2026-12-06
 
 - **Makora | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-05 and 2026-12-06
