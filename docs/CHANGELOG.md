@@ -3,6 +3,48 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-08
+
+- **DeepInfra | inclusionai/ling-3.2-flash** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **Featherless | deepseek/deepseek-chat-v3-0324** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **Featherless | deepseek/deepseek-r1-0528** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **Io Net | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | meta/muse-glimmer-30b** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | minimax/minimax-m3.1-flash** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | nvidia/nemotron-3.5-lightning** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **ModelRun | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **Nebius | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **NextBit | thinkingmachines/inkling-2-mini** gained ZDR eligibility between 2026-12-07 and 2026-12-08
+- **Amazon Bedrock | amazon/nova-premier-v1** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-07 and 2026-12-08
+- **CoreWeave | deepseek/deepseek-chat-v3.1** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **CoreWeave | nvidia/nemotron-3-ultra-550b-a55b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **PrimaLabs | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Relace | thinkingmachines/inkling-2-mini** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Tenstorrent | xiaomi/mimo-v2.6-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | deepseek/deepseek-v3.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | deepseek/deepseek-v4-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | google/gemma-4-26b-a4b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | google/gemma-4-31b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | minimax/minimax-m3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | mistralai/mistral-small-3.2-24b-instruct-2506** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-07 and 2026-12-08
+- **Venice | moonshotai/kimi-k2.6** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | nvidia/nemotron-3-ultra-550b-a55b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | nvidia/nemotron-3.5-lightning** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | openai/gpt-oss-120b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3-235b-a22b-07-25** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3-coder-480b-a35b-07-25** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3-vl-235b-a22b-instruct** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3.5-397b-a17b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3.6-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3.6-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | qwen/qwen3.8-2.4t-a95b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | z-ai/glm-4.6** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | z-ai/glm-4.7** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+- **Venice | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-07 and 2026-12-08
+
 ## 2026-12-07
 
 - **Featherless | deepseek/deepseek-v3.2** gained ZDR eligibility between 2026-12-06 and 2026-12-07

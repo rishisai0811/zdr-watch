@@ -44839,5 +44839,579 @@
   "variants_gained": [
    "Featherless | deepseek/deepseek-v3.2-20251201"
   ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "inclusionai/ling-3.2-flash",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | inclusionai/ling-3.2-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DeepInfra | inclusionai/ling-3.2-flash-20261113"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "deepseek/deepseek-chat-v3-0324",
+  "provider": "Featherless",
+  "route_key": "Featherless | deepseek/deepseek-chat-v3-0324",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | deepseek/deepseek-chat-v3-0324"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "deepseek/deepseek-r1-0528",
+  "provider": "Featherless",
+  "route_key": "Featherless | deepseek/deepseek-r1-0528",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Featherless | deepseek/deepseek-r1-0528"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Io Net",
+  "route_key": "Io Net | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Io Net | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "google/gemma-4-31b-it",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | google/gemma-4-31b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | google/gemma-4-31b-it-20260402"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "meta/muse-glimmer-30b",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | meta/muse-glimmer-30b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | meta/muse-glimmer-30b-20260810"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "minimax/minimax-m3.1-flash",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | minimax/minimax-m3.1-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | minimax/minimax-m3.1-flash-20261019"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "nvidia/nemotron-3.5-lightning",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | nvidia/nemotron-3.5-lightning",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | nvidia/nemotron-3.5-lightning-20260807"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "z-ai/glm-5.3",
+  "provider": "ModelRun",
+  "route_key": "ModelRun | z-ai/glm-5.3",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ModelRun | z-ai/glm-5.3-20260816"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "z-ai/glm-5.4",
+  "provider": "Nebius",
+  "route_key": "Nebius | z-ai/glm-5.4",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Nebius | z-ai/glm-5.4-20261202"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "model_base": "thinkingmachines/inkling-2-mini",
+  "provider": "NextBit",
+  "route_key": "NextBit | thinkingmachines/inkling-2-mini",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "NextBit | thinkingmachines/inkling-2-mini-20261120"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "amazon/nova-premier-v1",
+  "provider": "Amazon Bedrock",
+  "route_key": "Amazon Bedrock | amazon/nova-premier-v1",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Amazon Bedrock | amazon/nova-premier-v1"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-chat-v3.1",
+  "provider": "CoreWeave",
+  "route_key": "CoreWeave | deepseek/deepseek-chat-v3.1",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "CoreWeave | deepseek/deepseek-chat-v3.1"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "nvidia/nemotron-3-ultra-550b-a55b",
+  "provider": "CoreWeave",
+  "route_key": "CoreWeave | nvidia/nemotron-3-ultra-550b-a55b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "CoreWeave | nvidia/nemotron-3-ultra-550b-a55b-20260604"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "nvidia/nemotron-3.5-super-vl",
+  "provider": "PrimaLabs",
+  "route_key": "PrimaLabs | nvidia/nemotron-3.5-super-vl",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "PrimaLabs | nvidia/nemotron-3.5-super-vl-20261015"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "thinkingmachines/inkling-2-mini",
+  "provider": "Relace",
+  "route_key": "Relace | thinkingmachines/inkling-2-mini",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Relace | thinkingmachines/inkling-2-mini-20261120"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "xiaomi/mimo-v2.6-flash",
+  "provider": "Tenstorrent",
+  "route_key": "Tenstorrent | xiaomi/mimo-v2.6-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Tenstorrent | xiaomi/mimo-v2.6-flash-20260921"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v3.2",
+  "provider": "Venice",
+  "route_key": "Venice | deepseek/deepseek-v3.2",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | deepseek/deepseek-v3.2-20251201"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4-pro",
+  "provider": "Venice",
+  "route_key": "Venice | deepseek/deepseek-v4-pro",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | deepseek/deepseek-v4-pro-20260423",
+   "Venice | deepseek/deepseek-v4-pro-20260813"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "google/gemma-4-26b-a4b-it",
+  "provider": "Venice",
+  "route_key": "Venice | google/gemma-4-26b-a4b-it",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | google/gemma-4-26b-a4b-it-20260403"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "google/gemma-4-31b-it",
+  "provider": "Venice",
+  "route_key": "Venice | google/gemma-4-31b-it",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | google/gemma-4-31b-it-20260402"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "minimax/minimax-m3",
+  "provider": "Venice",
+  "route_key": "Venice | minimax/minimax-m3",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | minimax/minimax-m3-20260531"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "mistralai/mistral-small-3.2-24b-instruct-2506",
+  "provider": "Venice",
+  "route_key": "Venice | mistralai/mistral-small-3.2-24b-instruct-2506",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | mistralai/mistral-small-3.2-24b-instruct-2506"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "moonshotai/kimi-k2.6",
+  "provider": "Venice",
+  "route_key": "Venice | moonshotai/kimi-k2.6",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | moonshotai/kimi-k2.6-20260420"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "nvidia/nemotron-3-ultra-550b-a55b",
+  "provider": "Venice",
+  "route_key": "Venice | nvidia/nemotron-3-ultra-550b-a55b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | nvidia/nemotron-3-ultra-550b-a55b-20260604"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "nvidia/nemotron-3.5-lightning",
+  "provider": "Venice",
+  "route_key": "Venice | nvidia/nemotron-3.5-lightning",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | nvidia/nemotron-3.5-lightning-20260807"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "nvidia/nemotron-3.5-super-vl",
+  "provider": "Venice",
+  "route_key": "Venice | nvidia/nemotron-3.5-super-vl",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | nvidia/nemotron-3.5-super-vl-20261015"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "openai/gpt-oss-120b",
+  "provider": "Venice",
+  "route_key": "Venice | openai/gpt-oss-120b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | openai/gpt-oss-120b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "qwen/qwen3-235b-a22b-07-25",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3-235b-a22b-07-25",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3-235b-a22b-07-25"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "qwen/qwen3-coder-480b-a35b-07-25",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3-coder-480b-a35b-07-25",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3-coder-480b-a35b-07-25"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3-vl-235b-a22b-instruct",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3-vl-235b-a22b-instruct",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3-vl-235b-a22b-instruct"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.5-397b-a17b",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3.5-397b-a17b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3.5-397b-a17b-20260216"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.6-27b",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3.6-27b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3.6-27b-20260422"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.6-35b-a3b",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3.6-35b-a3b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3.6-35b-a3b-20260415"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.8-2.4t-a95b",
+  "provider": "Venice",
+  "route_key": "Venice | qwen/qwen3.8-2.4t-a95b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | qwen/qwen3.8-2.4t-a95b-20260812"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-4.6",
+  "provider": "Venice",
+  "route_key": "Venice | z-ai/glm-4.6",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | z-ai/glm-4.6"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-4.7",
+  "provider": "Venice",
+  "route_key": "Venice | z-ai/glm-4.7",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | z-ai/glm-4.7-20251222"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-07T03:53:03Z",
+   "2026-12-08T03:54:02Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.3",
+  "provider": "Venice",
+  "route_key": "Venice | z-ai/glm-5.3",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Venice | z-ai/glm-5.3-20260816"
+  ]
  }
 ]
