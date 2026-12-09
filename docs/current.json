@@ -1,98 +1,8 @@
 {
- "captured_at": "2026-12-08T03:54:02Z",
+ "captured_at": "2026-12-09T03:52:57Z",
  "source": "live",
- "route_count": 762,
+ "route_count": 752,
  "routes": [
-  {
-   "route_key": "AkashML | amazon/ergo-1.0",
-   "provider": "AkashML",
-   "model_base": "amazon/ergo-1.0",
-   "variants": [
-    "AkashML | amazon/ergo-1.0-20261201"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | google/gemma-4-26b-a4b-it",
-   "provider": "AkashML",
-   "model_base": "google/gemma-4-26b-a4b-it",
-   "variants": [
-    "AkashML | google/gemma-4-26b-a4b-it-20260403"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | meta-llama/llama-3.3-70b-instruct",
-   "provider": "AkashML",
-   "model_base": "meta-llama/llama-3.3-70b-instruct",
-   "variants": [
-    "AkashML | meta-llama/llama-3.3-70b-instruct"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | moonshotai/kimi-k3.1-pro",
-   "provider": "AkashML",
-   "model_base": "moonshotai/kimi-k3.1-pro",
-   "variants": [
-    "AkashML | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | openai/gpt-oss-120b",
-   "provider": "AkashML",
-   "model_base": "openai/gpt-oss-120b",
-   "variants": [
-    "AkashML | openai/gpt-oss-120b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | openai/gpt-oss-20b",
-   "provider": "AkashML",
-   "model_base": "openai/gpt-oss-20b",
-   "variants": [
-    "AkashML | openai/gpt-oss-20b"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | qwen/qwen3.6-35b-a3b",
-   "provider": "AkashML",
-   "model_base": "qwen/qwen3.6-35b-a3b",
-   "variants": [
-    "AkashML | qwen/qwen3.6-35b-a3b-20260415"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | qwen/qwen3.8-27b",
-   "provider": "AkashML",
-   "model_base": "qwen/qwen3.8-27b",
-   "variants": [
-    "AkashML | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | qwen/qwen4-35b-a3b",
-   "provider": "AkashML",
-   "model_base": "qwen/qwen4-35b-a3b",
-   "variants": [
-    "AkashML | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "AkashML | z-ai/glm-5.3",
-   "provider": "AkashML",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "AkashML | z-ai/glm-5.3-20260816"
-   ],
-   "safety_retention": false
-  },
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
    "provider": "Amazon Bedrock",
@@ -3444,6 +3354,15 @@
    "safety_retention": true
   },
   {
+   "route_key": "Google | google/gemini-nano-banana-3",
+   "provider": "Google",
+   "model_base": "google/gemini-nano-banana-3",
+   "variants": [
+    "Google | google/gemini-nano-banana-3-20261208"
+   ],
+   "safety_retention": true
+  },
+  {
    "route_key": "Google | google/gemma-4-26b-a4b-it",
    "provider": "Google",
    "model_base": "google/gemma-4-26b-a4b-it",
@@ -3458,6 +3377,15 @@
    "model_base": "meta/muse-ember",
    "variants": [
     "Google | meta/muse-ember-20261109"
+   ],
+   "safety_retention": true
+  },
+  {
+   "route_key": "Google | meta/muse-ember-1.1:free",
+   "provider": "Google",
+   "model_base": "meta/muse-ember-1.1:free",
+   "variants": [
+    "Google | meta/muse-ember-1.1-20261208:free"
    ],
    "safety_retention": true
   },
@@ -4231,6 +4159,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "ModelRun | deepseek/deepseek-v4.1-flash",
+   "provider": "ModelRun",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "ModelRun | deepseek/deepseek-v4.1-flash-20261017"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "ModelRun | google/gemma-4-31b-it",
    "provider": "ModelRun",
    "model_base": "google/gemma-4-31b-it",
@@ -4281,6 +4218,15 @@
    "model_base": "z-ai/glm-5.3",
    "variants": [
     "ModelRun | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "ModelRun | z-ai/glm-5.3-flash",
+   "provider": "ModelRun",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "ModelRun | z-ai/glm-5.3-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -4416,15 +4362,6 @@
    "model_base": "z-ai/glm-5.3-flash:tee",
    "variants": [
     "Near AI | z-ai/glm-5.3-flash-20260826:tee"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Nebius | deepseek/deepseek-v4-flash",
-   "provider": "Nebius",
-   "model_base": "deepseek/deepseek-v4-flash",
-   "variants": [
-    "Nebius | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
   },
@@ -4596,15 +4533,6 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Nebius | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Nebius | z-ai/glm-5.4",
-   "provider": "Nebius",
-   "model_base": "z-ai/glm-5.4",
-   "variants": [
-    "Nebius | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
@@ -5727,6 +5655,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "PrimaLabs | nvidia/nemotron-3.5-super-vl",
+   "provider": "PrimaLabs",
+   "model_base": "nvidia/nemotron-3.5-super-vl",
+   "variants": [
+    "PrimaLabs | nvidia/nemotron-3.5-super-vl-20261015"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "PrimaLabs | xiaomi/mimo-v2.6-pro",
    "provider": "PrimaLabs",
    "model_base": "xiaomi/mimo-v2.6-pro",
@@ -5786,15 +5723,6 @@
    "model_base": "moondream/parakeet-ultra",
    "variants": [
     "PrimeIntellect | moondream/parakeet-ultra-20261102"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "PrimeIntellect | nvidia/nemotron-3.5-super-vl",
-   "provider": "PrimeIntellect",
-   "model_base": "nvidia/nemotron-3.5-super-vl",
-   "variants": [
-    "PrimeIntellect | nvidia/nemotron-3.5-super-vl-20261015"
    ],
    "safety_retention": false
   },
@@ -6362,15 +6290,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Tenstorrent | z-ai/glm-5.3",
-   "provider": "Tenstorrent",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "Tenstorrent | z-ai/glm-5.3-20260816"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Together | canopylabs/orpheus-3b-0.1-ft",
    "provider": "Together",
    "model_base": "canopylabs/orpheus-3b-0.1-ft",
@@ -6664,7 +6583,6 @@
    "provider": "Venice",
    "model_base": "deepseek/deepseek-v4-flash",
    "variants": [
-    "Venice | deepseek/deepseek-v4-flash-20260423",
     "Venice | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
@@ -6685,15 +6603,6 @@
    "model_base": "minimax/minimax-m3.1-flash",
    "variants": [
     "Venice | minimax/minimax-m3.1-flash-20261019"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Venice | qwen/qwen3.5-35b-a3b",
-   "provider": "Venice",
-   "model_base": "qwen/qwen3.5-35b-a3b",
-   "variants": [
-    "Venice | qwen/qwen3.5-35b-a3b-20260224"
    ],
    "safety_retention": false
   },

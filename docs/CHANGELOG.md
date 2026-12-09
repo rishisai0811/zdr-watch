@@ -3,6 +3,30 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-09
+
+- **Google | google/gemini-nano-banana-3** gained ZDR eligibility between 2026-12-08 and 2026-12-09 [safety-retention]
+- **Google | meta/muse-ember-1.1:free** gained ZDR eligibility between 2026-12-08 and 2026-12-09 [safety-retention]
+- **ModelRun | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-08 and 2026-12-09
+- **ModelRun | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-08 and 2026-12-09
+- **PrimaLabs | nvidia/nemotron-3.5-super-vl** gained ZDR eligibility between 2026-12-08 and 2026-12-09
+- **AkashML | amazon/ergo-1.0** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | google/gemma-4-26b-a4b-it** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | meta-llama/llama-3.3-70b-instruct** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | moonshotai/kimi-k3.1-pro** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | openai/gpt-oss-120b** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | openai/gpt-oss-20b** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | qwen/qwen3.6-35b-a3b** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | qwen/qwen3.8-27b** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | qwen/qwen4-35b-a3b** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **AkashML | z-ai/glm-5.3** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **Nebius | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-08 and 2026-12-09
+- **Nebius | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-08 and 2026-12-09
+- **PrimeIntellect | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-08 and 2026-12-09
+- **Tenstorrent | z-ai/glm-5.3** lost ZDR eligibility (provider still served the model at check time) between 2026-12-08 and 2026-12-09
+- **Venice | qwen/qwen3.5-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-08 and 2026-12-09
+- **Venice | deepseek/deepseek-v4-flash** changed endpoint variants between 2026-12-08 and 2026-12-09
+
 ## 2026-12-08
 
 - **DeepInfra | inclusionai/ling-3.2-flash** gained ZDR eligibility between 2026-12-07 and 2026-12-08
