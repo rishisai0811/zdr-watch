@@ -3,6 +3,28 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-10
+
+- **Doubleword | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Doubleword | deepseek/deepseek-v4-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Doubleword | minimax/minimax-m3.1-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Doubleword | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Featherless | qwen/qwen3.8-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Krea | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Makora | inclusionai/ling-3.2-flash** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Nebius | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **Tenstorrent | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-09 and 2026-12-10
+- **NextBit | google/gemma-3-27b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-09 and 2026-12-10
+- **Tenstorrent | qwen/qwen3-32b-04-28** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-09 and 2026-12-10
+- **Together | canopylabs/orpheus-3b-0.1-ft** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-09 and 2026-12-10
+- **Together | deepseek/deepseek-v4-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-09 and 2026-12-10
+- **Venice | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-09 and 2026-12-10
+- **Azure | openai/gpt-6.2-astra** changed safety-retention flag between 2026-12-09 and 2026-12-10
+- **Azure | openai/gpt-6.2-astra-pro** changed safety-retention flag between 2026-12-09 and 2026-12-10
+- **Azure | openai/gpt-6.2-sol** changed safety-retention flag between 2026-12-09 and 2026-12-10
+- **Azure | openai/gpt-6.2-sol-pro** changed safety-retention flag between 2026-12-09 and 2026-12-10
+- **Cohere | deepseek/deepseek-v4-flash** changed endpoint variants between 2026-12-09 and 2026-12-10
+
 ## 2026-12-09
 
 - **Google | google/gemini-nano-banana-3** gained ZDR eligibility between 2026-12-08 and 2026-12-09 [safety-retention]

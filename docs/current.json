@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-09T03:52:57Z",
+ "captured_at": "2026-12-10T03:54:02Z",
  "source": "live",
- "route_count": 752,
+ "route_count": 756,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -892,7 +892,7 @@
    "variants": [
     "Azure | openai/gpt-6.2-astra-20261117"
    ],
-   "safety_retention": false
+   "safety_retention": true
   },
   {
    "route_key": "Azure | openai/gpt-6.2-astra-pro",
@@ -901,7 +901,7 @@
    "variants": [
     "Azure | openai/gpt-6.2-astra-pro-20261117"
    ],
-   "safety_retention": false
+   "safety_retention": true
   },
   {
    "route_key": "Azure | openai/gpt-6.2-sol",
@@ -910,7 +910,7 @@
    "variants": [
     "Azure | openai/gpt-6.2-sol-20261117"
    ],
-   "safety_retention": false
+   "safety_retention": true
   },
   {
    "route_key": "Azure | openai/gpt-6.2-sol-pro",
@@ -919,7 +919,7 @@
    "variants": [
     "Azure | openai/gpt-6.2-sol-pro-20261117"
    ],
-   "safety_retention": false
+   "safety_retention": true
   },
   {
    "route_key": "Azure | openai/text-embedding-3-large",
@@ -1260,6 +1260,7 @@
    "provider": "Cohere",
    "model_base": "deepseek/deepseek-v4-flash",
    "variants": [
+    "Cohere | deepseek/deepseek-v4-flash-20260423",
     "Cohere | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
@@ -2595,11 +2596,38 @@
    "safety_retention": false
   },
   {
+   "route_key": "Doubleword | amazon/ergo-1.0",
+   "provider": "Doubleword",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "Doubleword | amazon/ergo-1.0-20261201"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Doubleword | deepseek/deepseek-v4-flash",
+   "provider": "Doubleword",
+   "model_base": "deepseek/deepseek-v4-flash",
+   "variants": [
+    "Doubleword | deepseek/deepseek-v4-flash-20260731"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Doubleword | deepseek/deepseek-v4.1-flash",
    "provider": "Doubleword",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Doubleword | deepseek/deepseek-v4.1-flash-20261017"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Doubleword | minimax/minimax-m3.1-flash",
+   "provider": "Doubleword",
+   "model_base": "minimax/minimax-m3.1-flash",
+   "variants": [
+    "Doubleword | minimax/minimax-m3.1-flash-20261019"
    ],
    "safety_retention": false
   },
@@ -2618,6 +2646,15 @@
    "model_base": "z-ai/glm-5.3",
    "variants": [
     "Doubleword | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Doubleword | z-ai/glm-5.3-flash",
+   "provider": "Doubleword",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "Doubleword | z-ai/glm-5.3-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -2781,6 +2818,15 @@
    "model_base": "inclusionai/ling-3.2-air",
    "variants": [
     "Featherless | inclusionai/ling-3.2-air-20261125"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Featherless | qwen/qwen3.8-flash",
+   "provider": "Featherless",
+   "model_base": "qwen/qwen3.8-flash",
+   "variants": [
+    "Featherless | qwen/qwen3.8-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -3716,6 +3762,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+   "provider": "Krea",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Krea | deepseek/deepseek-v4.1-flash-20261017"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Krea | krea/k3-edit",
    "provider": "Krea",
    "model_base": "krea/k3-edit",
@@ -3830,6 +3885,15 @@
    "model_base": "google/gemma-4-31b-it",
    "variants": [
     "Makora | google/gemma-4-31b-it-20260402"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Makora | inclusionai/ling-3.2-flash",
+   "provider": "Makora",
+   "model_base": "inclusionai/ling-3.2-flash",
+   "variants": [
+    "Makora | inclusionai/ling-3.2-flash-20261113"
    ],
    "safety_retention": false
   },
@@ -4537,6 +4601,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Nebius | z-ai/glm-5.4",
+   "provider": "Nebius",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "Nebius | z-ai/glm-5.4-20261202"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "NextBit | google/gemma-2-27b-it",
    "provider": "NextBit",
    "model_base": "google/gemma-2-27b-it",
@@ -4551,15 +4624,6 @@
    "model_base": "google/gemma-3-12b-it",
    "variants": [
     "NextBit | google/gemma-3-12b-it"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "NextBit | google/gemma-3-27b-it",
-   "provider": "NextBit",
-   "model_base": "google/gemma-3-27b-it",
-   "variants": [
-    "NextBit | google/gemma-3-27b-it"
    ],
    "safety_retention": false
   },
@@ -6272,15 +6336,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Tenstorrent | qwen/qwen3-32b-04-28",
-   "provider": "Tenstorrent",
-   "model_base": "qwen/qwen3-32b-04-28",
-   "variants": [
-    "Tenstorrent | qwen/qwen3-32b-04-28"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Tenstorrent | qwen/qwen3.8-27b",
    "provider": "Tenstorrent",
    "model_base": "qwen/qwen3.8-27b",
@@ -6290,20 +6345,11 @@
    "safety_retention": false
   },
   {
-   "route_key": "Together | canopylabs/orpheus-3b-0.1-ft",
-   "provider": "Together",
-   "model_base": "canopylabs/orpheus-3b-0.1-ft",
+   "route_key": "Tenstorrent | z-ai/glm-5.3",
+   "provider": "Tenstorrent",
+   "model_base": "z-ai/glm-5.3",
    "variants": [
-    "Together | canopylabs/orpheus-3b-0.1-ft"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Together | deepseek/deepseek-v4-pro",
-   "provider": "Together",
-   "model_base": "deepseek/deepseek-v4-pro",
-   "variants": [
-    "Together | deepseek/deepseek-v4-pro-20260813"
+    "Tenstorrent | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -6630,15 +6676,6 @@
    "model_base": "xiaomi/mimo-v2.6-flash",
    "variants": [
     "Venice | xiaomi/mimo-v2.6-flash-20260921"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Venice | z-ai/glm-5.2",
-   "provider": "Venice",
-   "model_base": "z-ai/glm-5.2",
-   "variants": [
-    "Venice | z-ai/glm-5.2-20260616"
    ],
    "safety_retention": false
   },
