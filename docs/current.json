@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-10T03:54:02Z",
+ "captured_at": "2026-12-11T03:53:03Z",
  "source": "live",
- "route_count": 756,
+ "route_count": 762,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -238,6 +238,24 @@
    "safety_retention": false
   },
   {
+   "route_key": "Amazon Bedrock | google/gemma-4-26b-a4b-it",
+   "provider": "Amazon Bedrock",
+   "model_base": "google/gemma-4-26b-a4b-it",
+   "variants": [
+    "Amazon Bedrock | google/gemma-4-26b-a4b-it-20260403"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | google/gemma-4-31b-it",
+   "provider": "Amazon Bedrock",
+   "model_base": "google/gemma-4-31b-it",
+   "variants": [
+    "Amazon Bedrock | google/gemma-4-31b-it-20260402"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Amazon Bedrock | meta-llama/llama-3.1-70b-instruct",
    "provider": "Amazon Bedrock",
    "model_base": "meta-llama/llama-3.1-70b-instruct",
@@ -261,6 +279,15 @@
    "model_base": "meta-llama/llama-3.3-70b-instruct",
    "variants": [
     "Amazon Bedrock | meta-llama/llama-3.3-70b-instruct"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | mistralai/mistral-large-2512",
+   "provider": "Amazon Bedrock",
+   "model_base": "mistralai/mistral-large-2512",
+   "variants": [
+    "Amazon Bedrock | mistralai/mistral-large-2512"
    ],
    "safety_retention": false
   },
@@ -369,6 +396,15 @@
    "model_base": "z-ai/glm-5.3",
    "variants": [
     "Amazon Bedrock | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | z-ai/glm-5.4",
+   "provider": "Amazon Bedrock",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "Amazon Bedrock | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
@@ -1272,15 +1308,6 @@
    "variants": [
     "Cohere | deepseek/deepseek-v4.1-flash-20260910",
     "Cohere | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Cohere | xiaomi/mimo-v2.6-flash",
-   "provider": "Cohere",
-   "model_base": "xiaomi/mimo-v2.6-flash",
-   "variants": [
-    "Cohere | xiaomi/mimo-v2.6-flash-20260921"
    ],
    "safety_retention": false
   },
@@ -2569,6 +2596,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "DigitalOcean | thinkingmachines/inkling-2-small",
+   "provider": "DigitalOcean",
+   "model_base": "thinkingmachines/inkling-2-small",
+   "variants": [
+    "DigitalOcean | thinkingmachines/inkling-2-small-20261107"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "DigitalOcean | z-ai/glm-5.2",
    "provider": "DigitalOcean",
    "model_base": "z-ai/glm-5.2",
@@ -2740,6 +2776,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "ElevenLabs | elevenlabs/realtime-v1-mini",
+   "provider": "ElevenLabs",
+   "model_base": "elevenlabs/realtime-v1-mini",
+   "variants": [
+    "ElevenLabs | elevenlabs/realtime-v1-mini"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "ElevenLabs | elevenlabs/scribe-v2",
    "provider": "ElevenLabs",
    "model_base": "elevenlabs/scribe-v2",
@@ -2754,6 +2799,24 @@
    "model_base": "elevenlabs/scribe-v2-medical",
    "variants": [
     "ElevenLabs | elevenlabs/scribe-v2-medical-20260929"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "ElevenLabs | elevenlabs/scribe-v2-realtime",
+   "provider": "ElevenLabs",
+   "model_base": "elevenlabs/scribe-v2-realtime",
+   "variants": [
+    "ElevenLabs | elevenlabs/scribe-v2-realtime"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "ElevenLabs | elevenlabs/scribe-v3-live",
+   "provider": "ElevenLabs",
+   "model_base": "elevenlabs/scribe-v3-live",
+   "variants": [
+    "ElevenLabs | elevenlabs/scribe-v3-live"
    ],
    "safety_retention": false
   },
@@ -3535,15 +3598,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Inceptron | deepseek/deepseek-v4-flash",
-   "provider": "Inceptron",
-   "model_base": "deepseek/deepseek-v4-flash",
-   "variants": [
-    "Inceptron | deepseek/deepseek-v4-flash-20260731"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Inceptron | deepseek/deepseek-v4.1-flash",
    "provider": "Inceptron",
    "model_base": "deepseek/deepseek-v4.1-flash",
@@ -3749,24 +3803,6 @@
    "variants": [
     "Ionstream | deepseek/deepseek-v4.1-flash-20260910",
     "Ionstream | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Ionstream | qwen/qwen3.8-27b",
-   "provider": "Ionstream",
-   "model_base": "qwen/qwen3.8-27b",
-   "variants": [
-    "Ionstream | qwen/qwen3.8-27b-20260814"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
-   "provider": "Krea",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "Krea | deepseek/deepseek-v4.1-flash-20261017"
    ],
    "safety_retention": false
   },
@@ -4178,6 +4214,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Modal | qwen/qwen4-35b-a3b",
+   "provider": "Modal",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Modal | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Modal | thinkingmachines/inkling",
    "provider": "Modal",
    "model_base": "thinkingmachines/inkling",
@@ -4430,6 +4475,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Nebius | deepseek/deepseek-v4-flash",
+   "provider": "Nebius",
+   "model_base": "deepseek/deepseek-v4-flash",
+   "variants": [
+    "Nebius | deepseek/deepseek-v4-flash-20260731"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Nebius | deepseek/deepseek-v4-pro",
    "provider": "Nebius",
    "model_base": "deepseek/deepseek-v4-pro",
@@ -4462,15 +4516,6 @@
    "model_base": "meta/muse-spark-open",
    "variants": [
     "Nebius | meta/muse-spark-open-20261015"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Nebius | minimax/minimax-m3.1-flash",
-   "provider": "Nebius",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "Nebius | minimax/minimax-m3.1-flash-20261019"
    ],
    "safety_retention": false
   },
@@ -5260,15 +5305,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Parasail | moonshotai/kimi-k3.1-pro",
-   "provider": "Parasail",
-   "model_base": "moonshotai/kimi-k3.1-pro",
-   "variants": [
-    "Parasail | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Parasail | openai/gpt-oss-120b",
    "provider": "Parasail",
    "model_base": "openai/gpt-oss-120b",
@@ -6017,6 +6053,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Reka | thinkingmachines/inkling-2-small",
+   "provider": "Reka",
+   "model_base": "thinkingmachines/inkling-2-small",
+   "variants": [
+    "Reka | thinkingmachines/inkling-2-small-20261107"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Reka | z-ai/glm-5.3",
    "provider": "Reka",
    "model_base": "z-ai/glm-5.3",
@@ -6332,6 +6377,15 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Tenstorrent | deepseek/deepseek-v4.1-flash-20261017"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tenstorrent | qwen/qwen3-32b-04-28",
+   "provider": "Tenstorrent",
+   "model_base": "qwen/qwen3-32b-04-28",
+   "variants": [
+    "Tenstorrent | qwen/qwen3-32b-04-28"
    ],
    "safety_retention": false
   },

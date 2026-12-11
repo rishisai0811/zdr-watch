@@ -3,6 +3,27 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-11
+
+- **Amazon Bedrock | google/gemma-4-26b-a4b-it** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Amazon Bedrock | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Amazon Bedrock | mistralai/mistral-large-2512** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Amazon Bedrock | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **DigitalOcean | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **ElevenLabs | elevenlabs/realtime-v1-mini** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **ElevenLabs | elevenlabs/scribe-v2-realtime** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **ElevenLabs | elevenlabs/scribe-v3-live** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Modal | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Nebius | deepseek/deepseek-v4-flash** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Reka | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Tenstorrent | qwen/qwen3-32b-04-28** gained ZDR eligibility between 2026-12-10 and 2026-12-11
+- **Cohere | xiaomi/mimo-v2.6-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+- **Inceptron | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+- **Ionstream | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+- **Nebius | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+- **Parasail | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-10 and 2026-12-11
+
 ## 2026-12-10
 
 - **Doubleword | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-09 and 2026-12-10

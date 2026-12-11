@@ -45985,5 +45985,263 @@
    "Cohere | deepseek/deepseek-v4-flash-20260423"
   ],
   "variants_lost": []
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "google/gemma-4-26b-a4b-it",
+  "provider": "Amazon Bedrock",
+  "route_key": "Amazon Bedrock | google/gemma-4-26b-a4b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Amazon Bedrock | google/gemma-4-26b-a4b-it-20260403"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "google/gemma-4-31b-it",
+  "provider": "Amazon Bedrock",
+  "route_key": "Amazon Bedrock | google/gemma-4-31b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Amazon Bedrock | google/gemma-4-31b-it-20260402"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "mistralai/mistral-large-2512",
+  "provider": "Amazon Bedrock",
+  "route_key": "Amazon Bedrock | mistralai/mistral-large-2512",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Amazon Bedrock | mistralai/mistral-large-2512"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "z-ai/glm-5.4",
+  "provider": "Amazon Bedrock",
+  "route_key": "Amazon Bedrock | z-ai/glm-5.4",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Amazon Bedrock | z-ai/glm-5.4-20261202"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "thinkingmachines/inkling-2-small",
+  "provider": "DigitalOcean",
+  "route_key": "DigitalOcean | thinkingmachines/inkling-2-small",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DigitalOcean | thinkingmachines/inkling-2-small-20261107"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "elevenlabs/realtime-v1-mini",
+  "provider": "ElevenLabs",
+  "route_key": "ElevenLabs | elevenlabs/realtime-v1-mini",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ElevenLabs | elevenlabs/realtime-v1-mini"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "elevenlabs/scribe-v2-realtime",
+  "provider": "ElevenLabs",
+  "route_key": "ElevenLabs | elevenlabs/scribe-v2-realtime",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ElevenLabs | elevenlabs/scribe-v2-realtime"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "elevenlabs/scribe-v3-live",
+  "provider": "ElevenLabs",
+  "route_key": "ElevenLabs | elevenlabs/scribe-v3-live",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "ElevenLabs | elevenlabs/scribe-v3-live"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Modal",
+  "route_key": "Modal | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Modal | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "deepseek/deepseek-v4-flash",
+  "provider": "Nebius",
+  "route_key": "Nebius | deepseek/deepseek-v4-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Nebius | deepseek/deepseek-v4-flash-20260731"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "thinkingmachines/inkling-2-small",
+  "provider": "Reka",
+  "route_key": "Reka | thinkingmachines/inkling-2-small",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Reka | thinkingmachines/inkling-2-small-20261107"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "model_base": "qwen/qwen3-32b-04-28",
+  "provider": "Tenstorrent",
+  "route_key": "Tenstorrent | qwen/qwen3-32b-04-28",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Tenstorrent | qwen/qwen3-32b-04-28"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "xiaomi/mimo-v2.6-flash",
+  "provider": "Cohere",
+  "route_key": "Cohere | xiaomi/mimo-v2.6-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Cohere | xiaomi/mimo-v2.6-flash-20260921"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4-flash",
+  "provider": "Inceptron",
+  "route_key": "Inceptron | deepseek/deepseek-v4-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Inceptron | deepseek/deepseek-v4-flash-20260731"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "Ionstream",
+  "route_key": "Ionstream | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Ionstream | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Krea",
+  "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Krea | deepseek/deepseek-v4.1-flash-20261017"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "minimax/minimax-m3.1-flash",
+  "provider": "Nebius",
+  "route_key": "Nebius | minimax/minimax-m3.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Nebius | minimax/minimax-m3.1-flash-20261019"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-10T03:54:02Z",
+   "2026-12-11T03:53:03Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "Parasail",
+  "route_key": "Parasail | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Parasail | moonshotai/kimi-k3.1-pro-20261023"
+  ]
  }
 ]
