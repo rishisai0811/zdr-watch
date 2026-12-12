@@ -3,6 +3,32 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-12
+
+- **Azure | microsoft/azure-realtime** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Azure | microsoft/realtime-flash-1** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Azure | openai/gpt-realtime-2.1** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Cloudflare | cloudflare/clef-2** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **DeepInfra | nvidia/nemotron-3.5-embed-1b** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **DeepInfra | nvidia/nemotron-3.5-rerank-8b** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **DeepInfra | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Google | x-ai/grok-4.7** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Inferact vLLM | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Inferact vLLM | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Inferact vLLM | thinkingmachines/inkling-2-mini** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **Mistral | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-11 and 2026-12-12
+- **OpenAI | openai/gpt-6.3-astra** gained ZDR eligibility between 2026-12-11 and 2026-12-12 [safety-retention]
+- **Featherless | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-11 and 2026-12-12
+- **Liquid | liquid/d1.2-ultra** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12
+- **Makora | inclusionai/ling-3.2-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-11 and 2026-12-12
+- **OpenAI | openai/gpt-5-2025-08-07** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **OpenAI | openai/gpt-5-mini-2025-08-07** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **OpenAI | openai/gpt-5-nano-2025-08-07** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **OpenAI | openai/gpt-5-pro-2025-10-06** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **OpenAI | openai/o3-2025-04-16** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **OpenAI | openai/o3-pro-2025-06-10** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-11 and 2026-12-12 [safety-retention]
+- **Particle AI | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-11 and 2026-12-12
+
 ## 2026-12-11
 
 - **Amazon Bedrock | google/gemma-4-26b-a4b-it** gained ZDR eligibility between 2026-12-10 and 2026-12-11
