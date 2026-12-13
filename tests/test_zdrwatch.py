@@ -341,3 +341,30 @@ class TestEvidenceProvenance:
                "20251101000000": self._rec(["a/m-1"] + [f"x/m{i}" for i in range(301)])}
         evs = [self._rem("b/m-2", "2025-09-15T00:00:00Z", "2025-09-20T00:00:00Z")]
         assert "catalog_evidence" in catalog_evidence(evs, idx)[0]
+
+
+class TestNoChangeRender:
+    """A run with no route-set change must still refresh the 'Last observed' line."""
+
+    def test_no_change_run_rerenders_docs_without_events(self, tmp_path, monkeypatch):
+        import zdrwatch.__main__ as cli
+
+        monkeypatch.chdir(tmp_path)
+        snap = normalize([entry("A | m/one")], "2026-12-01T00:00:00Z", "live")
+        os.makedirs(tmp_path / "data", exist_ok=True)
+        with open(tmp_path / "data" / "latest.json", "w", encoding="utf-8") as f:
+            json.dump(snapshot_to_json(snap), f)
+
+        monkeypatch.setattr(cli, "fetch_live", lambda: [entry("A | m/one")])
+        rc = cli.cmd_check("https://example.test")
+        assert rc == 0
+
+        with open(tmp_path / "data" / "latest.json", encoding="utf-8") as f:
+            latest = json.load(f)
+        assert latest["captured_at"] != "2026-12-01T00:00:00Z"
+
+        index = (tmp_path / "docs" / "index.html").read_text(encoding="utf-8")
+        assert latest["captured_at"] in index
+        assert "<strong>1</strong> routes on the published ZDR list" in index
+        assert not (tmp_path / "data" / "history" / "events.jsonl").exists() or \
+            (tmp_path / "data" / "history" / "events.jsonl").read_text(encoding="utf-8").strip() == ""

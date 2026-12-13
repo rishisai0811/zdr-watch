@@ -104,6 +104,27 @@ route. Early history recorded some keys in the dated form; readers canonicalize
 at load time, so each route shows one merged timeline (the raw JSONL and raw
 capture snapshots are never rewritten).
 
+### Observed payload quirks (not classified, not on the page)
+
+Two properties of OpenRouter's `/api/v1/endpoints/zdr` payload can change the
+number of entries without changing the route set, so they produce no event and
+no "changes" verdict. Both are recorded here, not in the site copy, because
+neither is a ZDR-eligibility change:
+
+- **Quantization changes.** An endpoint can move between quantizations (seen
+  2026-12-13: `DeepInfra | qwen/qwen4-35b-a3b-20261203`, bf16 to fp4). The diff
+  compares route identity and endpoint variants, not precision, so this is
+  deliberately silent. If a quantization change ever needs to be surfaced, it
+  needs its own event type rather than riding on `variants_changed`.
+- **Duplicate entries.** The payload sometimes lists the same endpoint twice
+  (seen 2026-12-12 into 2026-12-13: `Relace | deepseek/deepseek-v4.1-flash-20260910`,
+  fp4/priority, twice then once). Identity-based diffing collapses the duplicate,
+  so the entry count moves while the route set does not.
+
+If either recurs often enough to risk masking a real change, add a classifier
+rule and a test at that point; until then a "no changes" verdict is correct for
+both.
+
 ## Catalog evidence for historical removals
 
 Provider-level causes (eligibility lost vs endpoint retired) are not decidable

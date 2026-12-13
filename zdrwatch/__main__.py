@@ -100,6 +100,11 @@ def cmd_check(site_url):
             print(f"classification unavailable ({exc}); removals stay unclassified", file=sys.stderr)
     interesting = [e for e in events if e["type"] != "variants_changed"]
     if not events:
+        # No route-set change, but the page promises "Last observed" is always the
+        # freshest observation. Advance the baseline timestamp and re-render so
+        # docs/ carries this run's capture time; no event is recorded.
+        save_latest(new)
+        render_all(site_url)
         print(f"no changes ({len(new['routes'])} routes)")
         return 0
     append_events(EVENTS, events)
