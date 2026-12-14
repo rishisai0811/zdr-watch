@@ -3,6 +3,11 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-14
+
+- **Morph | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-13 and 2026-12-14
+- **Pearl Research | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-13 and 2026-12-14
+
 ## 2026-12-12
 
 - **Azure | microsoft/azure-realtime** gained ZDR eligibility between 2026-12-11 and 2026-12-12

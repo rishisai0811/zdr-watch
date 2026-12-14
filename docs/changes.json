@@ -46574,5 +46574,33 @@
    "Particle AI | deepseek/deepseek-v4.1-flash-20260910"
   ],
   "variants_lost": []
+ },
+ {
+  "between": [
+   "2026-12-13T03:54:05Z",
+   "2026-12-14T03:53:10Z"
+  ],
+  "model_base": "z-ai/glm-5.3-flash",
+  "provider": "Morph",
+  "route_key": "Morph | z-ai/glm-5.3-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Morph | z-ai/glm-5.3-flash-20260826"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-13T03:54:05Z",
+   "2026-12-14T03:53:10Z"
+  ],
+  "model_base": "z-ai/glm-5.3-flash",
+  "provider": "Pearl Research",
+  "route_key": "Pearl Research | z-ai/glm-5.3-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Pearl Research | z-ai/glm-5.3-flash-20260826"
+  ]
  }
 ]

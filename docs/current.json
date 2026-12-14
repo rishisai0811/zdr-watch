@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-13T03:54:05Z",
+ "captured_at": "2026-12-14T03:53:10Z",
  "source": "live",
- "route_count": 766,
+ "route_count": 768,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -4502,6 +4502,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Morph | z-ai/glm-5.3-flash",
+   "provider": "Morph",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "Morph | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Near AI | deepseek/deepseek-v4.1-flash",
    "provider": "Near AI",
    "model_base": "deepseek/deepseek-v4.1-flash",
@@ -5626,6 +5635,15 @@
    "model_base": "z-ai/glm-5.3",
    "variants": [
     "Pearl Research | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Pearl Research | z-ai/glm-5.3-flash",
+   "provider": "Pearl Research",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "Pearl Research | z-ai/glm-5.3-flash-20260826"
    ],
    "safety_retention": false
   },
