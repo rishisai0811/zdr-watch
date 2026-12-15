@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-14T03:53:10Z",
+ "captured_at": "2026-12-15T03:53:02Z",
  "source": "live",
- "route_count": 768,
+ "route_count": 787,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -1242,7 +1242,8 @@
    "provider": "Cloudflare",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Cloudflare | deepseek/deepseek-v4.1-flash-20261017"
+    "Cloudflare | deepseek/deepseek-v4.1-flash-20261017",
+    "Cloudflare | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -1319,11 +1320,128 @@
    "safety_retention": false
   },
   {
+   "route_key": "Cohere | cohere/command-a-03-2025",
+   "provider": "Cohere",
+   "model_base": "cohere/command-a-03-2025",
+   "variants": [
+    "Cohere | cohere/command-a-03-2025"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Cohere | cohere/command-a-plus-05-2026",
    "provider": "Cohere",
    "model_base": "cohere/command-a-plus-05-2026",
    "variants": [
     "Cohere | cohere/command-a-plus-05-2026"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/command-r-08-2024",
+   "provider": "Cohere",
+   "model_base": "cohere/command-r-08-2024",
+   "variants": [
+    "Cohere | cohere/command-r-08-2024"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/command-r-plus-08-2024",
+   "provider": "Cohere",
+   "model_base": "cohere/command-r-plus-08-2024",
+   "variants": [
+    "Cohere | cohere/command-r-plus-08-2024"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/command-r7b-12-2024",
+   "provider": "Cohere",
+   "model_base": "cohere/command-r7b-12-2024",
+   "variants": [
+    "Cohere | cohere/command-r7b-12-2024"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/embed-5-fast",
+   "provider": "Cohere",
+   "model_base": "cohere/embed-5-fast",
+   "variants": [
+    "Cohere | cohere/embed-5-fast-20261029"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/embed-5-pro",
+   "provider": "Cohere",
+   "model_base": "cohere/embed-5-pro",
+   "variants": [
+    "Cohere | cohere/embed-5-pro-20261029"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/rerank-4-fast",
+   "provider": "Cohere",
+   "model_base": "cohere/rerank-4-fast",
+   "variants": [
+    "Cohere | cohere/rerank-4-fast"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/rerank-4-pro",
+   "provider": "Cohere",
+   "model_base": "cohere/rerank-4-pro",
+   "variants": [
+    "Cohere | cohere/rerank-4-pro"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/rerank-5-fast",
+   "provider": "Cohere",
+   "model_base": "cohere/rerank-5-fast",
+   "variants": [
+    "Cohere | cohere/rerank-5-fast-20261028"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/rerank-5-pro",
+   "provider": "Cohere",
+   "model_base": "cohere/rerank-5-pro",
+   "variants": [
+    "Cohere | cohere/rerank-5-pro-20261028"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/rerank-v3.5",
+   "provider": "Cohere",
+   "model_base": "cohere/rerank-v3.5",
+   "variants": [
+    "Cohere | cohere/rerank-v3.5"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/transcribe-2",
+   "provider": "Cohere",
+   "model_base": "cohere/transcribe-2",
+   "variants": [
+    "Cohere | cohere/transcribe-2-20261207"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | cohere/transcribe-2-nano",
+   "provider": "Cohere",
+   "model_base": "cohere/transcribe-2-nano",
+   "variants": [
+    "Cohere | cohere/transcribe-2-nano-20261207"
    ],
    "safety_retention": false
   },
@@ -1343,7 +1461,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Cohere | deepseek/deepseek-v4.1-flash-20260910",
-    "Cohere | deepseek/deepseek-v4.1-flash-20261017"
+    "Cohere | deepseek/deepseek-v4.1-flash-20261017",
+    "Cohere | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -1362,6 +1481,15 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Cohere | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Confidential AI | deepseek/deepseek-v4.1-flash",
+   "provider": "Confidential AI",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Confidential AI | deepseek/deepseek-v4.1-flash-20261017"
    ],
    "safety_retention": false
   },
@@ -1561,7 +1689,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Crusoe | deepseek/deepseek-v4.1-flash-20260910",
-    "Crusoe | deepseek/deepseek-v4.1-flash-20261017"
+    "Crusoe | deepseek/deepseek-v4.1-flash-20261017",
+    "Crusoe | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -1634,6 +1763,15 @@
    "model_base": "z-ai/glm-5.3",
    "variants": [
     "Decart | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Decart | z-ai/glm-5.3:free",
+   "provider": "Decart",
+   "model_base": "z-ai/glm-5.3:free",
+   "variants": [
+    "Decart | z-ai/glm-5.3-20260816:free"
    ],
    "safety_retention": false
   },
@@ -1762,7 +1900,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "DeepInfra | deepseek/deepseek-v4.1-flash-20260910",
-    "DeepInfra | deepseek/deepseek-v4.1-flash-20261017"
+    "DeepInfra | deepseek/deepseek-v4.1-flash-20261017",
+    "DeepInfra | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -2033,6 +2172,15 @@
    "model_base": "nace-ai/drex-max-finance",
    "variants": [
     "DeepInfra | nace-ai/drex-max-finance-20261110"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "DeepInfra | nace-ai/drex-max-v2",
+   "provider": "DeepInfra",
+   "model_base": "nace-ai/drex-max-v2",
+   "variants": [
+    "DeepInfra | nace-ai/drex-max-v2-20261214"
    ],
    "safety_retention": false
   },
@@ -2924,8 +3072,7 @@
    "provider": "Featherless",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Featherless | deepseek/deepseek-v4.1-flash-20260910",
-    "Featherless | deepseek/deepseek-v4.1-flash-20261017"
+    "Featherless | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -3007,7 +3154,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Fireworks | deepseek/deepseek-v4.1-flash-20260910",
-    "Fireworks | deepseek/deepseek-v4.1-flash-20261017"
+    "Fireworks | deepseek/deepseek-v4.1-flash-20261017",
+    "Fireworks | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -3706,6 +3854,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Inferact vLLM | deepseek/deepseek-v4.1-flash",
+   "provider": "Inferact vLLM",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Inferact vLLM | deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Inferact vLLM | google/gemma-4-31b-it",
    "provider": "Inferact vLLM",
    "model_base": "google/gemma-4-31b-it",
@@ -3765,7 +3922,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "InferenceNet | deepseek/deepseek-v4.1-flash-20260910",
-    "InferenceNet | deepseek/deepseek-v4.1-flash-20261017"
+    "InferenceNet | deepseek/deepseek-v4.1-flash-20261017",
+    "InferenceNet | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -3983,7 +4141,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Makora | deepseek/deepseek-v4.1-flash-20260910",
-    "Makora | deepseek/deepseek-v4.1-flash-20261017"
+    "Makora | deepseek/deepseek-v4.1-flash-20261017",
+    "Makora | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -4245,7 +4404,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Modal | deepseek/deepseek-v4.1-flash-20260910",
-    "Modal | deepseek/deepseek-v4.1-flash-20261017"
+    "Modal | deepseek/deepseek-v4.1-flash-20261017",
+    "Modal | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -4434,7 +4594,8 @@
    "provider": "Morph",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Morph | deepseek/deepseek-v4.1-flash-20261017"
+    "Morph | deepseek/deepseek-v4.1-flash-20261017",
+    "Morph | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -4462,6 +4623,15 @@
    "model_base": "morph/morph-v3-large",
    "variants": [
     "Morph | morph/morph-v3-large"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Morph | morph/prism",
+   "provider": "Morph",
+   "model_base": "morph/prism",
+   "variants": [
+    "Morph | morph/prism-20261205"
    ],
    "safety_retention": false
   },
@@ -4561,15 +4731,6 @@
    "model_base": "z-ai/glm-5.3-flash:tee",
    "variants": [
     "Near AI | z-ai/glm-5.3-flash-20260826:tee"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Nebius | deepseek/deepseek-v4-flash",
-   "provider": "Nebius",
-   "model_base": "deepseek/deepseek-v4-flash",
-   "variants": [
-    "Nebius | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
   },
@@ -5219,7 +5380,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Parasail | deepseek/deepseek-v4.1-flash-20260910",
-    "Parasail | deepseek/deepseek-v4.1-flash-20261017"
+    "Parasail | deepseek/deepseek-v4.1-flash-20261017",
+    "Parasail | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -5346,6 +5508,15 @@
    "model_base": "moonshotai/kimi-k3",
    "variants": [
     "Parasail | moonshotai/kimi-k3-20260715"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Parasail | moonshotai/kimi-k3.1-pro",
+   "provider": "Parasail",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Parasail | moonshotai/kimi-k3.1-pro-20261023"
    ],
    "safety_retention": false
   },
@@ -5534,7 +5705,8 @@
    "provider": "Pareto Inference",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Pareto Inference | deepseek/deepseek-v4.1-flash-20261017"
+    "Pareto Inference | deepseek/deepseek-v4.1-flash-20261017",
+    "Pareto Inference | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -5557,12 +5729,21 @@
    "safety_retention": false
   },
   {
+   "route_key": "Particle AI | amazon/ergo-1.0",
+   "provider": "Particle AI",
+   "model_base": "amazon/ergo-1.0",
+   "variants": [
+    "Particle AI | amazon/ergo-1.0-20261201"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Particle AI | deepseek/deepseek-v4.1-flash",
    "provider": "Particle AI",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Particle AI | deepseek/deepseek-v4.1-flash-20260910",
-    "Particle AI | deepseek/deepseek-v4.1-flash-20261017"
+    "Particle AI | deepseek/deepseek-v4.1-flash-20261017",
+    "Particle AI | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -5850,7 +6031,8 @@
    "provider": "PrimeIntellect",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "PrimeIntellect | deepseek/deepseek-v4.1-flash-20261017"
+    "PrimeIntellect | deepseek/deepseek-v4.1-flash-20261017",
+    "PrimeIntellect | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -6148,7 +6330,6 @@
    "provider": "Relace",
    "model_base": "deepseek/deepseek-v4-flash",
    "variants": [
-    "Relace | deepseek/deepseek-v4-flash-20260423",
     "Relace | deepseek/deepseek-v4-flash-20260731"
    ],
    "safety_retention": false
@@ -6169,7 +6350,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Relace | deepseek/deepseek-v4.1-flash-20260910",
-    "Relace | deepseek/deepseek-v4.1-flash-20261017"
+    "Relace | deepseek/deepseek-v4.1-flash-20261017",
+    "Relace | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -6431,7 +6613,8 @@
    "provider": "Tenstorrent",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261017"
+    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261017",
+    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },

@@ -3,6 +3,47 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-15
+
+- **Cohere | cohere/command-a-03-2025** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/command-r-08-2024** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/command-r-plus-08-2024** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/command-r7b-12-2024** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/embed-5-fast** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/embed-5-pro** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/rerank-4-fast** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/rerank-4-pro** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/rerank-5-fast** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/rerank-5-pro** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/rerank-v3.5** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/transcribe-2** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Cohere | cohere/transcribe-2-nano** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Confidential AI | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Decart | z-ai/glm-5.3:free** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **DeepInfra | nace-ai/drex-max-v2** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Inferact vLLM | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Morph | morph/prism** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Parasail | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Particle AI | amazon/ergo-1.0** gained ZDR eligibility between 2026-12-14 and 2026-12-15
+- **Nebius | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-14 and 2026-12-15
+- **Cloudflare | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Cohere | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Crusoe | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **DeepInfra | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Featherless | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Fireworks | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **InferenceNet | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Makora | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Modal | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Morph | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Parasail | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Pareto Inference | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Particle AI | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **PrimeIntellect | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Relace | deepseek/deepseek-v4-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Relace | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+- **Tenstorrent | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-14 and 2026-12-15
+
 ## 2026-12-14
 
 - **Morph | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-13 and 2026-12-14
