@@ -3,6 +3,39 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-16
+
+- **Anyscale | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **DeepInfra | nvidia/nemotron-3.5-decision-8b** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Featherless | qwen/qwen3.8-flash-next** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Google | google/gemini-decision-2** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Io Net | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Liquid | liquid/d1.3** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Modal | qwen/qwen3.8-2.4t-a95b** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **NextBit | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Particle AI | moonshotai/kimi-k3** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **Reflection | reflection/beam-1.0-501b-a23b** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **ScaleDown | scaledown/toolcall-fast:free** gained ZDR eligibility between 2026-12-15 and 2026-12-16
+- **DeepInfra | inclusionai/ling-3.0-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **DeepInfra | inclusionai/ling-3.0-flash-vl** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-15 and 2026-12-16
+- **DeepInfra | nace-ai/drex-v1.5** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-15 and 2026-12-16
+- **DeepInfra | nace-ai/drex-v2.0** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-15 and 2026-12-16
+- **Io Net | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **Relace | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **Venice | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **Venice | xiaomi/mimo-v2.6-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **Venice | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-15 and 2026-12-16
+- **BaseTen | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **CoreWeave | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **Doubleword | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **ModelRun | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **Pearl Research | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **PrimaLabs | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **River | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **Together | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **Venice | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+- **Wafer | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-15 and 2026-12-16
+
 ## 2026-12-15
 
 - **Cohere | cohere/command-a-03-2025** gained ZDR eligibility between 2026-12-14 and 2026-12-15
