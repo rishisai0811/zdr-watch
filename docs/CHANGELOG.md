@@ -3,6 +3,36 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-17
+
+- **Azure | moonshotai/kimi-k2.5-0127** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Azure | moonshotai/kimi-k2.6** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Azure | moonshotai/kimi-k2.7-code** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Azure | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Azure | openai/gpt-6.3-astra** gained ZDR eligibility between 2026-12-16 and 2026-12-17 [safety-retention]
+- **Cerebras | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Crusoe | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Featherless | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Google | meta/muse-ember-1.1** gained ZDR eligibility between 2026-12-16 and 2026-12-17 [safety-retention]
+- **Ionstream | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Krea | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Near AI | levanto/sage2** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Perplexity | perplexity/guardian-1-decider** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **TypeSafe | typesafe/jev-1.16** gained ZDR eligibility between 2026-12-16 and 2026-12-17
+- **Featherless | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Google | meta/muse-ember-1.1:free** lost ZDR eligibility (provider still served the model at check time) between 2026-12-16 and 2026-12-17 [safety-retention]
+- **Inferact vLLM | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Io Net | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Nebius | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Pareto Inference | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Relace | moonshotai/kimi-k3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Together | thinkingmachines/inkling** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-16 and 2026-12-17
+- **Ionstream | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-16 and 2026-12-17
+- **Pareto Inference | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-16 and 2026-12-17
+- **PrimaLabs | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-16 and 2026-12-17
+- **Reka | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-16 and 2026-12-17
+- **Sail Research | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-16 and 2026-12-17
+
 ## 2026-12-16
 
 - **Anyscale | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-15 and 2026-12-16

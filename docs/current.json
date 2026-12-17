@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-16T03:53:05Z",
+ "captured_at": "2026-12-17T03:53:02Z",
  "source": "live",
- "route_count": 789,
+ "route_count": 795,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -607,6 +607,42 @@
    "safety_retention": false
   },
   {
+   "route_key": "Azure | moonshotai/kimi-k2.5-0127",
+   "provider": "Azure",
+   "model_base": "moonshotai/kimi-k2.5-0127",
+   "variants": [
+    "Azure | moonshotai/kimi-k2.5-0127"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Azure | moonshotai/kimi-k2.6",
+   "provider": "Azure",
+   "model_base": "moonshotai/kimi-k2.6",
+   "variants": [
+    "Azure | moonshotai/kimi-k2.6-20260420"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Azure | moonshotai/kimi-k2.7-code",
+   "provider": "Azure",
+   "model_base": "moonshotai/kimi-k2.7-code",
+   "variants": [
+    "Azure | moonshotai/kimi-k2.7-code-20260612"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Azure | moonshotai/kimi-k3.1-pro",
+   "provider": "Azure",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Azure | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Azure | openai/gpt-4.1-2025-04-14",
    "provider": "Azure",
    "model_base": "openai/gpt-4.1-2025-04-14",
@@ -985,6 +1021,15 @@
    "safety_retention": true
   },
   {
+   "route_key": "Azure | openai/gpt-6.3-astra",
+   "provider": "Azure",
+   "model_base": "openai/gpt-6.3-astra",
+   "variants": [
+    "Azure | openai/gpt-6.3-astra-20261211"
+   ],
+   "safety_retention": true
+  },
+  {
    "route_key": "Azure | openai/gpt-realtime-2.1",
    "provider": "Azure",
    "model_base": "openai/gpt-realtime-2.1",
@@ -1199,6 +1244,15 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "Cerebras | qwen/qwen3.8-27b-20260814"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cerebras | thinkingmachines/inkling-2-small",
+   "provider": "Cerebras",
+   "model_base": "thinkingmachines/inkling-2-small",
+   "variants": [
+    "Cerebras | thinkingmachines/inkling-2-small-20261107"
    ],
    "safety_retention": false
   },
@@ -1738,6 +1792,15 @@
    "model_base": "openai/gpt-oss-120b",
    "variants": [
     "Crusoe | openai/gpt-oss-120b"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Crusoe | qwen/qwen3.8-27b",
+   "provider": "Crusoe",
+   "model_base": "qwen/qwen3.8-27b",
+   "variants": [
+    "Crusoe | qwen/qwen3.8-27b-20260814"
    ],
    "safety_retention": false
   },
@@ -3017,15 +3080,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Featherless | amazon/ergo-1.0",
-   "provider": "Featherless",
-   "model_base": "amazon/ergo-1.0",
-   "variants": [
-    "Featherless | amazon/ergo-1.0-20261201"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Featherless | deepseek/deepseek-chat-v3-0324",
    "provider": "Featherless",
    "model_base": "deepseek/deepseek-chat-v3-0324",
@@ -3058,6 +3112,15 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Featherless | deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Featherless | google/gemma-4-31b-it",
+   "provider": "Featherless",
+   "model_base": "google/gemma-4-31b-it",
+   "variants": [
+    "Featherless | google/gemma-4-31b-it-20260402"
    ],
    "safety_retention": false
   },
@@ -3695,11 +3758,11 @@
    "safety_retention": true
   },
   {
-   "route_key": "Google | meta/muse-ember-1.1:free",
+   "route_key": "Google | meta/muse-ember-1.1",
    "provider": "Google",
-   "model_base": "meta/muse-ember-1.1:free",
+   "model_base": "meta/muse-ember-1.1",
    "variants": [
-    "Google | meta/muse-ember-1.1-20261208:free"
+    "Google | meta/muse-ember-1.1-20261208"
    ],
    "safety_retention": true
   },
@@ -3875,15 +3938,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Inferact vLLM | minimax/minimax-m3.1-flash",
-   "provider": "Inferact vLLM",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "Inferact vLLM | minimax/minimax-m3.1-flash-20261019"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Inferact vLLM | moonshotai/kimi-k3.1-pro",
    "provider": "Inferact vLLM",
    "model_base": "moonshotai/kimi-k3.1-pro",
@@ -4003,15 +4057,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Io Net | deepseek/deepseek-v4.1-flash",
-   "provider": "Io Net",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "Io Net | deepseek/deepseek-v4.1-flash-20261214"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Io Net | google/gemma-4-26b-a4b-it",
    "provider": "Io Net",
    "model_base": "google/gemma-4-26b-a4b-it",
@@ -4052,8 +4097,25 @@
    "provider": "Ionstream",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Ionstream | deepseek/deepseek-v4.1-flash-20260910",
-    "Ionstream | deepseek/deepseek-v4.1-flash-20261017"
+    "Ionstream | deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Ionstream | z-ai/glm-5.3",
+   "provider": "Ionstream",
+   "model_base": "z-ai/glm-5.3",
+   "variants": [
+    "Ionstream | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+   "provider": "Krea",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Krea | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -4721,6 +4783,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Near AI | levanto/sage2",
+   "provider": "Near AI",
+   "model_base": "levanto/sage2",
+   "variants": [
+    "Near AI | levanto/sage2-20261209"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Near AI | openai/gpt-oss-120b",
    "provider": "Near AI",
    "model_base": "openai/gpt-oss-120b",
@@ -4915,15 +4986,6 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Nebius | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Nebius | z-ai/glm-5.4",
-   "provider": "Nebius",
-   "model_base": "z-ai/glm-5.4",
-   "variants": [
-    "Nebius | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
@@ -5723,20 +5785,10 @@
    "safety_retention": false
   },
   {
-   "route_key": "Pareto Inference | amazon/ergo-1.0",
-   "provider": "Pareto Inference",
-   "model_base": "amazon/ergo-1.0",
-   "variants": [
-    "Pareto Inference | amazon/ergo-1.0-20261201"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Pareto Inference | deepseek/deepseek-v4.1-flash",
    "provider": "Pareto Inference",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Pareto Inference | deepseek/deepseek-v4.1-flash-20261017",
     "Pareto Inference | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -5888,6 +5940,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Perplexity | perplexity/guardian-1-decider",
+   "provider": "Perplexity",
+   "model_base": "perplexity/guardian-1-decider",
+   "variants": [
+    "Perplexity | perplexity/guardian-1-decider-20261216"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Perplexity | perplexity/pplx-decider-flash-v1.2",
    "provider": "Perplexity",
    "model_base": "perplexity/pplx-decider-flash-v1.2",
@@ -6018,8 +6079,7 @@
    "provider": "PrimaLabs",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "PrimaLabs | deepseek/deepseek-v4.1-flash-20261017",
-    "PrimaLabs | deepseek/deepseek-v4.1-flash-20261214"
+    "PrimaLabs | deepseek/deepseek-v4.1-flash-20261017"
    ],
    "safety_retention": false
   },
@@ -6291,7 +6351,8 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Reka | deepseek/deepseek-v4.1-flash-20260910",
-    "Reka | deepseek/deepseek-v4.1-flash-20261017"
+    "Reka | deepseek/deepseek-v4.1-flash-20261017",
+    "Reka | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -6394,15 +6455,6 @@
     "Relace | deepseek/deepseek-v4.1-flash-20260910",
     "Relace | deepseek/deepseek-v4.1-flash-20261017",
     "Relace | deepseek/deepseek-v4.1-flash-20261214"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Relace | moonshotai/kimi-k3",
-   "provider": "Relace",
-   "model_base": "moonshotai/kimi-k3",
-   "variants": [
-    "Relace | moonshotai/kimi-k3-20260715"
    ],
    "safety_retention": false
   },
@@ -6530,7 +6582,8 @@
    "provider": "Sail Research",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Sail Research | deepseek/deepseek-v4.1-flash-20261017"
+    "Sail Research | deepseek/deepseek-v4.1-flash-20261017",
+    "Sail Research | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -6862,15 +6915,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Together | thinkingmachines/inkling",
-   "provider": "Together",
-   "model_base": "thinkingmachines/inkling",
-   "variants": [
-    "Together | thinkingmachines/inkling-20260715"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Together | thinkingmachines/inkling-2-small",
    "provider": "Together",
    "model_base": "thinkingmachines/inkling-2-small",
@@ -6930,6 +6974,15 @@
    "model_base": "typesafe/jev-1.14",
    "variants": [
     "TypeSafe | typesafe/jev-1.14-20261014"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "TypeSafe | typesafe/jev-1.16",
+   "provider": "TypeSafe",
+   "model_base": "typesafe/jev-1.16",
+   "variants": [
+    "TypeSafe | typesafe/jev-1.16-20261216"
    ],
    "safety_retention": false
   },
