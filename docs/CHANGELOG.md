@@ -3,6 +3,28 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-18
+
+- **CoreWeave | nvidia/nemotron-3-ultra-550b-a55b** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Featherless | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Fireworks | minimax/minimax-m4** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Io Net | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Ionstream | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Mistral | mistralai/mistral-5-flash** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Mistral | mistralai/mistral-5-nano** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Nebius | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Tinfoil | deepseek/deepseek-v4.1-flash:tee** gained ZDR eligibility between 2026-12-17 and 2026-12-18
+- **Featherless | qwen/qwen3.8-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Featherless | qwen/qwen3.8-flash-next** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-17 and 2026-12-18
+- **Io Net | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Ionstream | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Morph | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Pareto Inference | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Pearl Research | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-17 and 2026-12-18
+- **Anyscale | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-17 and 2026-12-18
+- **Inceptron | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-17 and 2026-12-18
+- **Morph | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-17 and 2026-12-18
+
 ## 2026-12-17
 
 - **Azure | moonshotai/kimi-k2.5-0127** gained ZDR eligibility between 2026-12-16 and 2026-12-17
