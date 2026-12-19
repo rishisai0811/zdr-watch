@@ -3,6 +3,45 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-19
+
+- **Cohere | google/gemma-4-26b-a4b-it:tee** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Cohere | google/gemma-4-31b-it:tee** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Cohere | qwen/qwen4-35b-a3b:tee** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **CoreWeave | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **DekaLLM | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **DekaLLM | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Google | google/gemini-helium** gained ZDR eligibility between 2026-12-18 and 2026-12-19 [safety-retention]
+- **Hyperbolic | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inferact vLLM | moonshotai/kimi-k3** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | deepseek/deepseek-v4-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | deepseek/deepseek-v4-pro** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | google/gemma-4-26b-a4b-it** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | inworld-ai/inworld-stt-1** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | inworld-ai/inworld-tts-2** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | inworld-ai/inworld-tts-2-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | thinkingmachines/inkling-2-mini** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Inworld | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Ornn | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Parasail | qwen/qwen3.6-35b-a3b** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Pearl Research | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **PrimaLabs | minimax/minimax-m3** gained ZDR eligibility between 2026-12-18 and 2026-12-19
+- **Featherless | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **ModelRun | meta/muse-glimmer-30b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **ModelRun | nvidia/nemotron-3.5-lightning** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **Particle AI | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **Relace | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **Relace | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **Together | openai/gpt-oss-120b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-18 and 2026-12-19
+- **DigitalOcean | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-18 and 2026-12-19
+- **PrimaLabs | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-18 and 2026-12-19
+- **Tenstorrent | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-18 and 2026-12-19
+- **Venice | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-18 and 2026-12-19
+
 ## 2026-12-18
 
 - **CoreWeave | nvidia/nemotron-3-ultra-550b-a55b** gained ZDR eligibility between 2026-12-17 and 2026-12-18
