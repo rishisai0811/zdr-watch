@@ -3,6 +3,21 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-20
+
+- **DeepInfra | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **Inferact vLLM | google/gemma-4-26b-a4b-it** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **Inferact vLLM | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **Inworld | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **Modal | minimax/minimax-m4** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **Perplexity | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **PrimeIntellect | prime-intellect/intellect-4** gained ZDR eligibility between 2026-12-19 and 2026-12-20
+- **DeepInfra | cloudflare/clef-flash** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-19 and 2026-12-20
+- **DeepInfra | nace-ai/drex-max** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-19 and 2026-12-20
+- **DeepInfra | nace-ai/drex-max-finance** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-19 and 2026-12-20
+- **Ornn | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-19 and 2026-12-20
+- **Tenstorrent | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-19 and 2026-12-20
+
 ## 2026-12-19
 
 - **Cohere | google/gemma-4-26b-a4b-it:tee** gained ZDR eligibility between 2026-12-18 and 2026-12-19

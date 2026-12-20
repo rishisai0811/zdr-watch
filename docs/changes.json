@@ -48744,5 +48744,177 @@
    "Venice | deepseek/deepseek-v4.1-flash-20261214"
   ],
   "variants_lost": []
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "meta/muse-glimmer-1.5",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | meta/muse-glimmer-1.5",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DeepInfra | meta/muse-glimmer-1.5-20261218"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "google/gemma-4-26b-a4b-it",
+  "provider": "Inferact vLLM",
+  "route_key": "Inferact vLLM | google/gemma-4-26b-a4b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inferact vLLM | google/gemma-4-26b-a4b-it-20260403"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "Inferact vLLM",
+  "route_key": "Inferact vLLM | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inferact vLLM | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "meta/muse-glimmer-1.5",
+  "provider": "Inworld",
+  "route_key": "Inworld | meta/muse-glimmer-1.5",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inworld | meta/muse-glimmer-1.5-20261218"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "minimax/minimax-m4",
+  "provider": "Modal",
+  "route_key": "Modal | minimax/minimax-m4",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Modal | minimax/minimax-m4-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Perplexity",
+  "route_key": "Perplexity | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Perplexity | deepseek/deepseek-v4.1-flash-20261214"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "prime-intellect/intellect-4",
+  "provider": "PrimeIntellect",
+  "route_key": "PrimeIntellect | prime-intellect/intellect-4",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "PrimeIntellect | prime-intellect/intellect-4-20261218"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "cloudflare/clef-flash",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | cloudflare/clef-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "DeepInfra | cloudflare/clef-flash"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "nace-ai/drex-max",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | nace-ai/drex-max",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "DeepInfra | nace-ai/drex-max-20261016"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "nace-ai/drex-max-finance",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | nace-ai/drex-max-finance",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "DeepInfra | nace-ai/drex-max-finance-20261110"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "Ornn",
+  "route_key": "Ornn | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Ornn | moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-19T03:52:57Z",
+   "2026-12-20T03:36:51Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Tenstorrent",
+  "route_key": "Tenstorrent | deepseek/deepseek-v4.1-flash",
+  "type": "variants_changed",
+  "variants_gained": [
+   "Tenstorrent | deepseek/deepseek-v4.1-flash-20261214"
+  ],
+  "variants_lost": []
  }
 ]
