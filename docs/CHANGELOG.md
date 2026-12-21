@@ -3,6 +3,17 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-21
+
+- **Cohere | qwen/qwen3.8-27b:tee** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **ElevenLabs | elevenlabs/scribe-v3** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **Featherless | tencent/hy4-flash** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **Io Net | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **Tinfoil | google/gemma-4-31b-it:tee** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **Tinfoil | thinkingmachines/inkling-2-small:tee** gained ZDR eligibility between 2026-12-20 and 2026-12-21
+- **Particle AI | moonshotai/kimi-k3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-20 and 2026-12-21
+- **Particle AI | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-20 and 2026-12-21
+
 ## 2026-12-20
 
 - **DeepInfra | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-19 and 2026-12-20

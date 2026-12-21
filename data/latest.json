@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-20T03:36:51Z",
+ "captured_at": "2026-12-21T03:54:54Z",
  "source": "live",
- "route_count": 816,
+ "route_count": 820,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -1546,6 +1546,15 @@
    "model_base": "google/gemma-4-31b-it:tee",
    "variants": [
     "Cohere | google/gemma-4-31b-it-20260402:tee"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Cohere | qwen/qwen3.8-27b:tee",
+   "provider": "Cohere",
+   "model_base": "qwen/qwen3.8-27b:tee",
+   "variants": [
+    "Cohere | qwen/qwen3.8-27b-20260814:tee"
    ],
    "safety_retention": false
   },
@@ -3118,6 +3127,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "ElevenLabs | elevenlabs/scribe-v3",
+   "provider": "ElevenLabs",
+   "model_base": "elevenlabs/scribe-v3",
+   "variants": [
+    "ElevenLabs | elevenlabs/scribe-v3-20261110"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "ElevenLabs | elevenlabs/scribe-v3-live",
    "provider": "ElevenLabs",
    "model_base": "elevenlabs/scribe-v3-live",
@@ -3195,6 +3213,15 @@
    "model_base": "qwen/qwen4-35b-a3b",
    "variants": [
     "Featherless | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Featherless | tencent/hy4-flash",
+   "provider": "Featherless",
+   "model_base": "tencent/hy4-flash",
+   "variants": [
+    "Featherless | tencent/hy4-flash-20261116"
    ],
    "safety_retention": false
   },
@@ -4246,6 +4273,15 @@
    "model_base": "google/gemma-4-26b-a4b-it",
    "variants": [
     "Io Net | google/gemma-4-26b-a4b-it-20260403"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Io Net | meta/muse-glimmer-1.5",
+   "provider": "Io Net",
+   "model_base": "meta/muse-glimmer-1.5",
+   "variants": [
+    "Io Net | meta/muse-glimmer-1.5-20261218"
    ],
    "safety_retention": false
   },
@@ -6014,24 +6050,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Particle AI | moonshotai/kimi-k3",
-   "provider": "Particle AI",
-   "model_base": "moonshotai/kimi-k3",
-   "variants": [
-    "Particle AI | moonshotai/kimi-k3-20260715"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Particle AI | moonshotai/kimi-k3.1-pro",
-   "provider": "Particle AI",
-   "model_base": "moonshotai/kimi-k3.1-pro",
-   "variants": [
-    "Particle AI | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Particle AI | particle-ai/particle-1",
    "provider": "Particle AI",
    "model_base": "particle-ai/particle-1",
@@ -6949,6 +6967,24 @@
    "model_base": "deepseek/deepseek-v4.1-flash:tee",
    "variants": [
     "Tinfoil | deepseek/deepseek-v4.1-flash-20261214:tee"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tinfoil | google/gemma-4-31b-it:tee",
+   "provider": "Tinfoil",
+   "model_base": "google/gemma-4-31b-it:tee",
+   "variants": [
+    "Tinfoil | google/gemma-4-31b-it-20260402:tee"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tinfoil | thinkingmachines/inkling-2-small:tee",
+   "provider": "Tinfoil",
+   "model_base": "thinkingmachines/inkling-2-small:tee",
+   "variants": [
+    "Tinfoil | thinkingmachines/inkling-2-small-20261107:tee"
    ],
    "safety_retention": false
   },
