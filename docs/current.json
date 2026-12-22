@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-21T03:54:54Z",
+ "captured_at": "2026-12-22T03:44:10Z",
  "source": "live",
- "route_count": 820,
+ "route_count": 835,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -198,6 +198,15 @@
    "model_base": "anthropic/claude-sonnet-5.5",
    "variants": [
     "Amazon Bedrock | anthropic/claude-sonnet-5.5-20260928"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Amazon Bedrock | anthropic/claude-sonnet-5.6",
+   "provider": "Amazon Bedrock",
+   "model_base": "anthropic/claude-sonnet-5.6",
+   "variants": [
+    "Amazon Bedrock | anthropic/claude-sonnet-5.6-20261221"
    ],
    "safety_retention": false
   },
@@ -1692,15 +1701,6 @@
    "model_base": "moonshotai/kimi-k2.7-code",
    "variants": [
     "CoreWeave | moonshotai/kimi-k2.7-code-20260612"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "CoreWeave | nvidia/nemotron-3-ultra-550b-a55b",
-   "provider": "CoreWeave",
-   "model_base": "nvidia/nemotron-3-ultra-550b-a55b",
-   "variants": [
-    "CoreWeave | nvidia/nemotron-3-ultra-550b-a55b-20260604"
    ],
    "safety_retention": false
   },
@@ -3543,6 +3543,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Google | anthropic/claude-sonnet-5.6",
+   "provider": "Google",
+   "model_base": "anthropic/claude-sonnet-5.6",
+   "variants": [
+    "Google | anthropic/claude-sonnet-5.6-20261221"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Google | deepseek/deepseek-v4.1-flash",
    "provider": "Google",
    "model_base": "deepseek/deepseek-v4.1-flash",
@@ -4232,6 +4241,69 @@
    "safety_retention": false
   },
   {
+   "route_key": "Inworld | inworld-ai/inworld-tts-2-flash:free",
+   "provider": "Inworld",
+   "model_base": "inworld-ai/inworld-tts-2-flash:free",
+   "variants": [
+    "Inworld | inworld-ai/inworld-tts-2-flash-20261217:free"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld-ai/inworld-tts-2:free",
+   "provider": "Inworld",
+   "model_base": "inworld-ai/inworld-tts-2:free",
+   "variants": [
+    "Inworld | inworld-ai/inworld-tts-2-20261217:free"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld/inworld-stt-1.5",
+   "provider": "Inworld",
+   "model_base": "inworld/inworld-stt-1.5",
+   "variants": [
+    "Inworld | inworld/inworld-stt-1.5-20261222"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld/inworld-stt-1.5-realtime",
+   "provider": "Inworld",
+   "model_base": "inworld/inworld-stt-1.5-realtime",
+   "variants": [
+    "Inworld | inworld/inworld-stt-1.5-realtime-20261217"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld/inworld-stt-1.5-realtime:free",
+   "provider": "Inworld",
+   "model_base": "inworld/inworld-stt-1.5-realtime:free",
+   "variants": [
+    "Inworld | inworld/inworld-stt-1.5-realtime-20261217:free"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld/inworld-tts-2",
+   "provider": "Inworld",
+   "model_base": "inworld/inworld-tts-2",
+   "variants": [
+    "Inworld | inworld/inworld-tts-2-20261222"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Inworld | inworld/inworld-tts-2-flash",
+   "provider": "Inworld",
+   "model_base": "inworld/inworld-tts-2-flash",
+   "variants": [
+    "Inworld | inworld/inworld-tts-2-flash-20261222"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Inworld | meta/muse-glimmer-1.5",
    "provider": "Inworld",
    "model_base": "meta/muse-glimmer-1.5",
@@ -4340,6 +4412,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+   "provider": "Krea",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Krea | deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Krea | krea/k3-edit",
    "provider": "Krea",
    "model_base": "krea/k3-edit",
@@ -4434,8 +4515,6 @@
    "provider": "Makora",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Makora | deepseek/deepseek-v4.1-flash-20260910",
-    "Makora | deepseek/deepseek-v4.1-flash-20261017",
     "Makora | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -4446,15 +4525,6 @@
    "model_base": "google/gemma-4-26b-a4b-it",
    "variants": [
     "Makora | google/gemma-4-26b-a4b-it-20260403"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Makora | google/gemma-4-31b-it",
-   "provider": "Makora",
-   "model_base": "google/gemma-4-31b-it",
-   "variants": [
-    "Makora | google/gemma-4-31b-it-20260402"
    ],
    "safety_retention": false
   },
@@ -4473,33 +4543,6 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "Makora | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Makora | qwen/qwen4-35b-a3b",
-   "provider": "Makora",
-   "model_base": "qwen/qwen4-35b-a3b",
-   "variants": [
-    "Makora | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Makora | xiaomi/mimo-v2.6-flash",
-   "provider": "Makora",
-   "model_base": "xiaomi/mimo-v2.6-flash",
-   "variants": [
-    "Makora | xiaomi/mimo-v2.6-flash-20260921"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Makora | z-ai/glm-5.3",
-   "provider": "Makora",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "Makora | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -4648,6 +4691,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Mistral | mistralai/voxtral-mini-transcribe-3-1",
+   "provider": "Mistral",
+   "model_base": "mistralai/voxtral-mini-transcribe-3-1",
+   "variants": [
+    "Mistral | mistralai/voxtral-mini-transcribe-3-1-20261221"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Mistral | mistralai/voxtral-mini-tts-2603",
    "provider": "Mistral",
    "model_base": "mistralai/voxtral-mini-tts-2603",
@@ -4666,6 +4718,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Mistral | mistralai/voxtral-mini-tts-3-1",
+   "provider": "Mistral",
+   "model_base": "mistralai/voxtral-mini-tts-3-1",
+   "variants": [
+    "Mistral | mistralai/voxtral-mini-tts-3-1-20261221"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Mistral | mistralai/voxtral-small-24b-2507",
    "provider": "Mistral",
    "model_base": "mistralai/voxtral-small-24b-2507",
@@ -4680,6 +4741,15 @@
    "model_base": "mistralai/voxtral-small-transcribe-3-0",
    "variants": [
     "Mistral | mistralai/voxtral-small-transcribe-3-0-20261020"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Mistral | mistralai/voxtral-small-transcribe-3-1",
+   "provider": "Mistral",
+   "model_base": "mistralai/voxtral-small-transcribe-3-1",
+   "variants": [
+    "Mistral | mistralai/voxtral-small-transcribe-3-1-20261221"
    ],
    "safety_retention": false
   },
@@ -4980,6 +5050,24 @@
    "model_base": "qwen/qwen4-35b-a3b",
    "variants": [
     "Morph | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Morph | z-ai/glm-5.2",
+   "provider": "Morph",
+   "model_base": "z-ai/glm-5.2",
+   "variants": [
+    "Morph | z-ai/glm-5.2-20260616"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Morph | z-ai/glm-5.3",
+   "provider": "Morph",
+   "model_base": "z-ai/glm-5.3",
+   "variants": [
+    "Morph | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -6050,6 +6138,24 @@
    "safety_retention": false
   },
   {
+   "route_key": "Particle AI | moonshotai/kimi-k3",
+   "provider": "Particle AI",
+   "model_base": "moonshotai/kimi-k3",
+   "variants": [
+    "Particle AI | moonshotai/kimi-k3-20260715"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Particle AI | moonshotai/kimi-k3.1-pro",
+   "provider": "Particle AI",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Particle AI | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Particle AI | particle-ai/particle-1",
    "provider": "Particle AI",
    "model_base": "particle-ai/particle-1",
@@ -6272,6 +6378,15 @@
    "model_base": "perplexity/sonar-reasoning-pro",
    "variants": [
     "Perplexity | perplexity/sonar-reasoning-pro"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Perplexity | z-ai/glm-5.3-flash",
+   "provider": "Perplexity",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "Perplexity | z-ai/glm-5.3-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -6980,11 +7095,29 @@
    "safety_retention": false
   },
   {
+   "route_key": "Tinfoil | moonshotai/kimi-k3.1-pro:tee",
+   "provider": "Tinfoil",
+   "model_base": "moonshotai/kimi-k3.1-pro:tee",
+   "variants": [
+    "Tinfoil | moonshotai/kimi-k3.1-pro-20261023:tee"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Tinfoil | thinkingmachines/inkling-2-small:tee",
    "provider": "Tinfoil",
    "model_base": "thinkingmachines/inkling-2-small:tee",
    "variants": [
     "Tinfoil | thinkingmachines/inkling-2-small-20261107:tee"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tinfoil | z-ai/glm-5.3:tee",
+   "provider": "Tinfoil",
+   "model_base": "z-ai/glm-5.3:tee",
+   "variants": [
+    "Tinfoil | z-ai/glm-5.3-20260816:tee"
    ],
    "safety_retention": false
   },

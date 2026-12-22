@@ -3,6 +3,35 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-22
+
+- **Amazon Bedrock | anthropic/claude-sonnet-5.6** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Google | anthropic/claude-sonnet-5.6** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld-ai/inworld-tts-2-flash:free** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld-ai/inworld-tts-2:free** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld/inworld-stt-1.5** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld/inworld-stt-1.5-realtime** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld/inworld-stt-1.5-realtime:free** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld/inworld-tts-2** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Inworld | inworld/inworld-tts-2-flash** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Krea | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Mistral | mistralai/voxtral-mini-transcribe-3-1** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Mistral | mistralai/voxtral-mini-tts-3-1** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Mistral | mistralai/voxtral-small-transcribe-3-1** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Morph | z-ai/glm-5.2** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Morph | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Particle AI | moonshotai/kimi-k3** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Particle AI | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Perplexity | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Tinfoil | moonshotai/kimi-k3.1-pro:tee** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **Tinfoil | z-ai/glm-5.3:tee** gained ZDR eligibility between 2026-12-21 and 2026-12-22
+- **CoreWeave | nvidia/nemotron-3-ultra-550b-a55b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-21 and 2026-12-22
+- **Makora | google/gemma-4-31b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-21 and 2026-12-22
+- **Makora | qwen/qwen4-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-21 and 2026-12-22
+- **Makora | xiaomi/mimo-v2.6-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-21 and 2026-12-22
+- **Makora | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-21 and 2026-12-22
+- **Makora | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-21 and 2026-12-22
+
 ## 2026-12-21
 
 - **Cohere | qwen/qwen3.8-27b:tee** gained ZDR eligibility between 2026-12-20 and 2026-12-21
