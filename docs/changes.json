@@ -49400,5 +49400,422 @@
    "Makora | deepseek/deepseek-v4.1-flash-20260910",
    "Makora | deepseek/deepseek-v4.1-flash-20261017"
   ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "qwen/qwen3-tts-1.7b",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | qwen/qwen3-tts-1.7b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DeepInfra | qwen/qwen3-tts-1.7b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "resembleai/chatterbox-multilingual",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | resembleai/chatterbox-multilingual",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DeepInfra | resembleai/chatterbox-multilingual-20261222"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "resembleai/chatterbox-turbo",
+  "provider": "DeepInfra",
+  "route_key": "DeepInfra | resembleai/chatterbox-turbo",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "DeepInfra | resembleai/chatterbox-turbo-20261222"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "google/gemma-4-26b-a4b-it",
+  "provider": "InferenceNet",
+  "route_key": "InferenceNet | google/gemma-4-26b-a4b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "InferenceNet | google/gemma-4-26b-a4b-it-20260403"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "google/gemma-4-31b-it",
+  "provider": "InferenceNet",
+  "route_key": "InferenceNet | google/gemma-4-31b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "InferenceNet | google/gemma-4-31b-it-20260402"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "qwen/qwen3.6-35b-a3b",
+  "provider": "InferenceNet",
+  "route_key": "InferenceNet | qwen/qwen3.6-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "InferenceNet | qwen/qwen3.6-35b-a3b-20260415"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "xiaomi/mimo-v2.6-flash",
+  "provider": "Inworld",
+  "route_key": "Inworld | xiaomi/mimo-v2.6-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inworld | xiaomi/mimo-v2.6-flash-20260921"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "xiaomi/mimo-v2.6-pro",
+  "provider": "Inworld",
+  "route_key": "Inworld | xiaomi/mimo-v2.6-pro",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inworld | xiaomi/mimo-v2.6-pro-20260921"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "google/gemma-4-31b-it",
+  "provider": "KT",
+  "route_key": "KT | google/gemma-4-31b-it",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | google/gemma-4-31b-it-20260402"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "kt/midm-k-3.0-pro",
+  "provider": "KT",
+  "route_key": "KT | kt/midm-k-3.0-pro",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | kt/midm-k-3.0-pro"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "moonshotai/kimi-k3",
+  "provider": "KT",
+  "route_key": "KT | moonshotai/kimi-k3",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | moonshotai/kimi-k3-20260715"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "KT",
+  "route_key": "KT | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "motif-technologies/motif-3",
+  "provider": "KT",
+  "route_key": "KT | motif-technologies/motif-3",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | motif-technologies/motif-3"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "nvidia/nemotron-3-ultra-550b-a55b",
+  "provider": "KT",
+  "route_key": "KT | nvidia/nemotron-3-ultra-550b-a55b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | nvidia/nemotron-3-ultra-550b-a55b-20260604"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "upstage/solar-pro4",
+  "provider": "KT",
+  "route_key": "KT | upstage/solar-pro4",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | upstage/solar-pro4-20260810"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "z-ai/glm-5.3-flash",
+  "provider": "KT",
+  "route_key": "KT | z-ai/glm-5.3-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "KT | z-ai/glm-5.3-flash-20260826"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "Ornn",
+  "route_key": "Ornn | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Ornn | moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "microsoft/mai-transcribe-1.5",
+  "provider": "Azure",
+  "route_key": "Azure | microsoft/mai-transcribe-1.5",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Azure | microsoft/mai-transcribe-1.5"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4-flash",
+  "provider": "DigitalOcean",
+  "route_key": "DigitalOcean | deepseek/deepseek-v4-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "DigitalOcean | deepseek/deepseek-v4-flash-20260731"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "inworld-ai/inworld-stt-1",
+  "provider": "Inworld",
+  "route_key": "Inworld | inworld-ai/inworld-stt-1",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Inworld | inworld-ai/inworld-stt-1-20261217"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "google/gemma-3-27b-it",
+  "provider": "Nebius",
+  "route_key": "Nebius | google/gemma-3-27b-it",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Nebius | google/gemma-3-27b-it"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "nousresearch/hermes-4-405b",
+  "provider": "Nebius",
+  "route_key": "Nebius | nousresearch/hermes-4-405b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Nebius | nousresearch/hermes-4-405b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "nvidia/nemotron-3-nano-30b-a3b",
+  "provider": "Nebius",
+  "route_key": "Nebius | nvidia/nemotron-3-nano-30b-a3b",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Nebius | nvidia/nemotron-3-nano-30b-a3b"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.2",
+  "provider": "Nebius",
+  "route_key": "Nebius | z-ai/glm-5.2",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Nebius | z-ai/glm-5.2-20260616"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Perplexity",
+  "route_key": "Perplexity | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Perplexity | deepseek/deepseek-v4.1-flash-20261214"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "scaledown/toolcall-fast:free",
+  "provider": "ScaleDown",
+  "route_key": "ScaleDown | scaledown/toolcall-fast:free",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "ScaleDown | scaledown/toolcall-fast-20261215:free"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.3",
+  "provider": "Tenstorrent",
+  "route_key": "Tenstorrent | z-ai/glm-5.3",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Tenstorrent | z-ai/glm-5.3-20260816"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "cause": "model_retired",
+  "model_base": "togethercomputer/tev1-4b-experimental",
+  "provider": "Together",
+  "route_key": "Together | togethercomputer/tev1-4b-experimental",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Together | togethercomputer/tev1-4b-experimental-20260923"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-22T03:44:10Z",
+   "2026-12-23T03:56:59Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Makora",
+  "route_key": "Makora | deepseek/deepseek-v4.1-flash",
+  "type": "variants_changed",
+  "variants_gained": [
+   "Makora | deepseek/deepseek-v4.1-flash-20261017"
+  ],
+  "variants_lost": []
  }
 ]

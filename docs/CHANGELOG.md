@@ -3,6 +3,38 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-23
+
+- **DeepInfra | qwen/qwen3-tts-1.7b** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **DeepInfra | resembleai/chatterbox-multilingual** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **DeepInfra | resembleai/chatterbox-turbo** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **InferenceNet | google/gemma-4-26b-a4b-it** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **InferenceNet | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **InferenceNet | qwen/qwen3.6-35b-a3b** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **Inworld | xiaomi/mimo-v2.6-flash** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **Inworld | xiaomi/mimo-v2.6-pro** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | google/gemma-4-31b-it** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | kt/midm-k-3.0-pro** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | moonshotai/kimi-k3** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | motif-technologies/motif-3** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | nvidia/nemotron-3-ultra-550b-a55b** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | upstage/solar-pro4** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **KT | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **Ornn | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-22 and 2026-12-23
+- **Azure | microsoft/mai-transcribe-1.5** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **DigitalOcean | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-22 and 2026-12-23
+- **Inworld | inworld-ai/inworld-stt-1** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **Nebius | google/gemma-3-27b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-22 and 2026-12-23
+- **Nebius | nousresearch/hermes-4-405b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **Nebius | nvidia/nemotron-3-nano-30b-a3b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **Nebius | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-22 and 2026-12-23
+- **Perplexity | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-22 and 2026-12-23
+- **ScaleDown | scaledown/toolcall-fast:free** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **Tenstorrent | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-22 and 2026-12-23
+- **Together | togethercomputer/tev1-4b-experimental** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-22 and 2026-12-23
+- **Makora | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-22 and 2026-12-23
+
 ## 2026-12-22
 
 - **Amazon Bedrock | anthropic/claude-sonnet-5.6** gained ZDR eligibility between 2026-12-21 and 2026-12-22
