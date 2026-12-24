@@ -3,6 +3,32 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-24
+
+- **Azure | meta/muse-ember-1.1** gained ZDR eligibility between 2026-12-23 and 2026-12-24 [safety-retention]
+- **Azure | meta/muse-spark-1.3** gained ZDR eligibility between 2026-12-23 and 2026-12-24 [safety-retention]
+- **Azure | meta/muse-wonder** gained ZDR eligibility between 2026-12-23 and 2026-12-24 [safety-retention]
+- **Azure | openai/gpt-realtime-2.1-mini** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Confidential AI | deepseek/deepseek-v4.1-flash:tee** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **DekaLLM | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **ElevenLabs | elevenlabs/realtime-v1-max** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **InferenceNet | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Inworld | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Parasail | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Perplexity | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **ScaleDown | scaledown/toolcall-fast** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Tenstorrent | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Venice | tencent/hy4** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Venice | xiaomi/mimo-v2.6-flash** gained ZDR eligibility between 2026-12-23 and 2026-12-24
+- **Confidential AI | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **InferenceNet | google/gemma-4-26b-a4b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **InferenceNet | google/gemma-4-31b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **InferenceNet | qwen/qwen3.6-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **Makora | moonshotai/kimi-k3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **Perplexity | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **PrimaLabs | minimax/minimax-m3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-23 and 2026-12-24
+- **Krea | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-23 and 2026-12-24
+
 ## 2026-12-23
 
 - **DeepInfra | qwen/qwen3-tts-1.7b** gained ZDR eligibility between 2026-12-22 and 2026-12-23
