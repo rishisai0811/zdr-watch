@@ -3,6 +3,42 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-25
+
+- **DeepInfra | tencent/hy4.1-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **DeepInfra | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Friendli | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Inworld | minimax/minimax-m3.1-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Morph | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **OpenInference | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Ornn | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **PrimaLabs | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **PrimeIntellect | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Wafer | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-24 and 2026-12-25
+- **Crusoe | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **DeepInfra | thinkingmachines/inkling-small** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-24 and 2026-12-25
+- **Inferact vLLM | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Makora | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Morph | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Morph | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | deepseek/deepseek-v4-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | meta/muse-spark-open** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | moonshotai/kimi-k3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | nvidia/nemotron-3.5-super-vl** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | openai/gpt-oss-120b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | qwen/qwen3-30b-a3b-instruct-2507** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | qwen/qwen3-embedding-8b** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-24 and 2026-12-25
+- **Nebius | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | reflection/beam-1.0-501b-a23b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | thinkingmachines/inkling-2-small** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Nebius | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-24 and 2026-12-25
+- **Krea | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-24 and 2026-12-25
+- **Relace | deepseek/deepseek-v4-pro** changed endpoint variants between 2026-12-24 and 2026-12-25
+
 ## 2026-12-24
 
 - **Azure | meta/muse-ember-1.1** gained ZDR eligibility between 2026-12-23 and 2026-12-24 [safety-retention]
