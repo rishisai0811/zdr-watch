@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-25T04:01:00Z",
+ "captured_at": "2026-12-26T03:46:52Z",
  "source": "live",
- "route_count": 838,
+ "route_count": 841,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -422,7 +422,6 @@
    "provider": "Anyscale",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Anyscale | deepseek/deepseek-v4.1-flash-20261017",
     "Anyscale | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -1618,6 +1617,16 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Cohere | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Confidential AI | deepseek/deepseek-v4.1-flash",
+   "provider": "Confidential AI",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Confidential AI | deepseek/deepseek-v4.1-flash-20261017",
+    "Confidential AI | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -4122,6 +4131,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Inferact vLLM | moonshotai/kimi-k3.1-pro",
+   "provider": "Inferact vLLM",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Inferact vLLM | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Inferact vLLM | qwen/qwen3.8-27b",
    "provider": "Inferact vLLM",
    "model_base": "qwen/qwen3.8-27b",
@@ -5722,15 +5740,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "OpenInference | z-ai/glm-5.3-flash",
-   "provider": "OpenInference",
-   "model_base": "z-ai/glm-5.3-flash",
-   "variants": [
-    "OpenInference | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Ornn | deepseek/deepseek-v4.1-flash",
    "provider": "Ornn",
    "model_base": "deepseek/deepseek-v4.1-flash",
@@ -5745,6 +5754,24 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "Ornn | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Ornn | z-ai/glm-5.3",
+   "provider": "Ornn",
+   "model_base": "z-ai/glm-5.3",
+   "variants": [
+    "Ornn | z-ai/glm-5.3-20260816"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Ornn | z-ai/glm-5.4",
+   "provider": "Ornn",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "Ornn | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
@@ -6905,6 +6932,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "River | z-ai/glm-5.4",
+   "provider": "River",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "River | z-ai/glm-5.4-20261202"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Sail Research | deepseek/deepseek-v4-flash",
    "provider": "Sail Research",
    "model_base": "deepseek/deepseek-v4-flash",
@@ -7046,16 +7082,6 @@
    "model_base": "speechify/simba-3.5",
    "variants": [
     "Speechify | speechify/simba-3.5-20261111"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Tenstorrent | deepseek/deepseek-v4.1-flash",
-   "provider": "Tenstorrent",
-   "model_base": "deepseek/deepseek-v4.1-flash",
-   "variants": [
-    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261017",
-    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
   },
@@ -7247,15 +7273,6 @@
    "model_base": "qwen/qwen3.5-9b",
    "variants": [
     "Together | qwen/qwen3.5-9b-20260310"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Together | reflection/beam-1.0-501b-a23b",
-   "provider": "Together",
-   "model_base": "reflection/beam-1.0-501b-a23b",
-   "variants": [
-    "Together | reflection/beam-1.0-501b-a23b-20261016"
    ],
    "safety_retention": false
   },
@@ -7502,6 +7519,15 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "Wafer | qwen/qwen3.8-27b-20260814"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Wafer | qwen/qwen4-35b-a3b",
+   "provider": "Wafer",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Wafer | qwen/qwen4-35b-a3b-20261203"
    ],
    "safety_retention": false
   },

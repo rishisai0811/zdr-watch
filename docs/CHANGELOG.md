@@ -3,6 +3,19 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-26
+
+- **Confidential AI | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **Inferact vLLM | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **Ornn | z-ai/glm-5.3** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **Ornn | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **River | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **Wafer | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-25 and 2026-12-26
+- **OpenInference | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-25 and 2026-12-26
+- **Tenstorrent | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-25 and 2026-12-26
+- **Together | reflection/beam-1.0-501b-a23b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-25 and 2026-12-26
+- **Anyscale | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-25 and 2026-12-26
+
 ## 2026-12-25
 
 - **DeepInfra | tencent/hy4.1-flash** gained ZDR eligibility between 2026-12-24 and 2026-12-25
