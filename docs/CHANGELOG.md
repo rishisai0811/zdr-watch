@@ -3,6 +3,22 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-27
+
+- **OpenInference | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-26 and 2026-12-27
+- **PrimeIntellect | nvidia/nemotron-3.5-decision-8b** gained ZDR eligibility between 2026-12-26 and 2026-12-27
+- **Tenstorrent | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-26 and 2026-12-27
+- **Tenstorrent | moonshotai/kimi-k3.1-pro** gained ZDR eligibility between 2026-12-26 and 2026-12-27
+- **Inworld | deepseek/deepseek-v4-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Inworld | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Inworld | thinkingmachines/inkling-2-mini** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Io Net | thinkingmachines/inkling-2-mini** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Ornn | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Ornn | z-ai/glm-5.3** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-26 and 2026-12-27
+- **Anyscale | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-26 and 2026-12-27
+- **Confidential AI | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-26 and 2026-12-27
+- **Confidential AI | deepseek/deepseek-v4.1-flash:tee** changed endpoint variants between 2026-12-26 and 2026-12-27
+
 ## 2026-12-26
 
 - **Confidential AI | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-25 and 2026-12-26

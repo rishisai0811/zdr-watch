@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-26T03:46:52Z",
+ "captured_at": "2026-12-27T03:33:53Z",
  "source": "live",
- "route_count": 841,
+ "route_count": 839,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -422,6 +422,7 @@
    "provider": "Anyscale",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
+    "Anyscale | deepseek/deepseek-v4.1-flash-20261017",
     "Anyscale | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -1625,7 +1626,6 @@
    "provider": "Confidential AI",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Confidential AI | deepseek/deepseek-v4.1-flash-20261017",
     "Confidential AI | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -1635,7 +1635,6 @@
    "provider": "Confidential AI",
    "model_base": "deepseek/deepseek-v4.1-flash:tee",
    "variants": [
-    "Confidential AI | deepseek/deepseek-v4.1-flash-20261017:tee",
     "Confidential AI | deepseek/deepseek-v4.1-flash-20261214:tee"
    ],
    "safety_retention": false
@@ -4259,15 +4258,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Inworld | deepseek/deepseek-v4-flash",
-   "provider": "Inworld",
-   "model_base": "deepseek/deepseek-v4-flash",
-   "variants": [
-    "Inworld | deepseek/deepseek-v4-flash-20260731"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Inworld | deepseek/deepseek-v4-pro",
    "provider": "Inworld",
    "model_base": "deepseek/deepseek-v4-pro",
@@ -4395,29 +4385,11 @@
    "safety_retention": false
   },
   {
-   "route_key": "Inworld | minimax/minimax-m3.1-flash",
-   "provider": "Inworld",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "Inworld | minimax/minimax-m3.1-flash-20261019"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Inworld | qwen/qwen4-35b-a3b",
    "provider": "Inworld",
    "model_base": "qwen/qwen4-35b-a3b",
    "variants": [
     "Inworld | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Inworld | thinkingmachines/inkling-2-mini",
-   "provider": "Inworld",
-   "model_base": "thinkingmachines/inkling-2-mini",
-   "variants": [
-    "Inworld | thinkingmachines/inkling-2-mini-20261120"
    ],
    "safety_retention": false
   },
@@ -4499,15 +4471,6 @@
    "model_base": "qwen/qwen4-35b-a3b",
    "variants": [
     "Io Net | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Io Net | thinkingmachines/inkling-2-mini",
-   "provider": "Io Net",
-   "model_base": "thinkingmachines/inkling-2-mini",
-   "variants": [
-    "Io Net | thinkingmachines/inkling-2-mini-20261120"
    ],
    "safety_retention": false
   },
@@ -5740,11 +5703,11 @@
    "safety_retention": false
   },
   {
-   "route_key": "Ornn | deepseek/deepseek-v4.1-flash",
-   "provider": "Ornn",
-   "model_base": "deepseek/deepseek-v4.1-flash",
+   "route_key": "OpenInference | z-ai/glm-5.3-flash",
+   "provider": "OpenInference",
+   "model_base": "z-ai/glm-5.3-flash",
    "variants": [
-    "Ornn | deepseek/deepseek-v4.1-flash-20261214"
+    "OpenInference | z-ai/glm-5.3-flash-20260826"
    ],
    "safety_retention": false
   },
@@ -5754,15 +5717,6 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "Ornn | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Ornn | z-ai/glm-5.3",
-   "provider": "Ornn",
-   "model_base": "z-ai/glm-5.3",
-   "variants": [
-    "Ornn | z-ai/glm-5.3-20260816"
    ],
    "safety_retention": false
   },
@@ -6539,6 +6493,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "PrimeIntellect | nvidia/nemotron-3.5-decision-8b",
+   "provider": "PrimeIntellect",
+   "model_base": "nvidia/nemotron-3.5-decision-8b",
+   "variants": [
+    "PrimeIntellect | nvidia/nemotron-3.5-decision-8b-20261208"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "PrimeIntellect | nvidia/nemotron-3.5-transcribe",
    "provider": "PrimeIntellect",
    "model_base": "nvidia/nemotron-3.5-transcribe",
@@ -7082,6 +7045,24 @@
    "model_base": "speechify/simba-3.5",
    "variants": [
     "Speechify | speechify/simba-3.5-20261111"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tenstorrent | deepseek/deepseek-v4.1-flash",
+   "provider": "Tenstorrent",
+   "model_base": "deepseek/deepseek-v4.1-flash",
+   "variants": [
+    "Tenstorrent | deepseek/deepseek-v4.1-flash-20261214"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Tenstorrent | moonshotai/kimi-k3.1-pro",
+   "provider": "Tenstorrent",
+   "model_base": "moonshotai/kimi-k3.1-pro",
+   "variants": [
+    "Tenstorrent | moonshotai/kimi-k3.1-pro-20261023"
    ],
    "safety_retention": false
   },
