@@ -3,6 +3,17 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-28
+
+- **Featherless | tencent/hy4.1-flash** gained ZDR eligibility between 2026-12-27 and 2026-12-28
+- **Pearl Research | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-27 and 2026-12-28
+- **DekaLLM | qwen/qwen4-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-27 and 2026-12-28
+- **Friendli | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-27 and 2026-12-28
+- **Inworld | xiaomi/mimo-v2.6-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-27 and 2026-12-28
+- **OpenInference | google/gemma-4-31b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-27 and 2026-12-28
+- **Inworld | deepseek/deepseek-v4-pro** changed endpoint variants between 2026-12-27 and 2026-12-28
+- **Inworld | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-27 and 2026-12-28
+
 ## 2026-12-27
 
 - **OpenInference | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-26 and 2026-12-27

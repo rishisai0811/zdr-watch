@@ -1,7 +1,7 @@
 {
- "captured_at": "2026-12-27T03:33:53Z",
+ "captured_at": "2026-12-28T03:33:48Z",
  "source": "live",
- "route_count": 839,
+ "route_count": 837,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -2872,15 +2872,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "DekaLLM | qwen/qwen4-35b-a3b",
-   "provider": "DekaLLM",
-   "model_base": "qwen/qwen4-35b-a3b",
-   "variants": [
-    "DekaLLM | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "DekaLLM | z-ai/glm-5.3-flash",
    "provider": "DekaLLM",
    "model_base": "z-ai/glm-5.3-flash",
@@ -3298,6 +3289,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Featherless | tencent/hy4.1-flash",
+   "provider": "Featherless",
+   "model_base": "tencent/hy4.1-flash",
+   "variants": [
+    "Featherless | tencent/hy4.1-flash-20261224"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Featherless | tngtech/deepseek-r1t2-chimera",
    "provider": "Featherless",
    "model_base": "tngtech/deepseek-r1t2-chimera",
@@ -3485,15 +3485,6 @@
    "model_base": "google/gemma-4-31b-it",
    "variants": [
     "Friendli | google/gemma-4-31b-it-20260402"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Friendli | z-ai/glm-5.2",
-   "provider": "Friendli",
-   "model_base": "z-ai/glm-5.2",
-   "variants": [
-    "Friendli | z-ai/glm-5.2-20260616"
    ],
    "safety_retention": false
   },
@@ -4262,6 +4253,7 @@
    "provider": "Inworld",
    "model_base": "deepseek/deepseek-v4-pro",
    "variants": [
+    "Inworld | deepseek/deepseek-v4-pro-20260423",
     "Inworld | deepseek/deepseek-v4-pro-20260813"
    ],
    "safety_retention": false
@@ -4271,7 +4263,6 @@
    "provider": "Inworld",
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
-    "Inworld | deepseek/deepseek-v4.1-flash-20261017",
     "Inworld | deepseek/deepseek-v4.1-flash-20261214"
    ],
    "safety_retention": false
@@ -4390,15 +4381,6 @@
    "model_base": "qwen/qwen4-35b-a3b",
    "variants": [
     "Inworld | qwen/qwen4-35b-a3b-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Inworld | xiaomi/mimo-v2.6-flash",
-   "provider": "Inworld",
-   "model_base": "xiaomi/mimo-v2.6-flash",
-   "variants": [
-    "Inworld | xiaomi/mimo-v2.6-flash-20260921"
    ],
    "safety_retention": false
   },
@@ -5694,15 +5676,6 @@
    "safety_retention": true
   },
   {
-   "route_key": "OpenInference | google/gemma-4-31b-it",
-   "provider": "OpenInference",
-   "model_base": "google/gemma-4-31b-it",
-   "variants": [
-    "OpenInference | google/gemma-4-31b-it-20260402"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "OpenInference | z-ai/glm-5.3-flash",
    "provider": "OpenInference",
    "model_base": "z-ai/glm-5.3-flash",
@@ -6217,6 +6190,15 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Pearl Research | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Pearl Research | z-ai/glm-5.4",
+   "provider": "Pearl Research",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "Pearl Research | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
