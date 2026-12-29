@@ -3,6 +3,24 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-29
+
+- **CoreWeave | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **DekaLLM | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **Doubleword | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **Doubleword | z-ai/glm-5.2** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **Morph | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **NextBit | meta/muse-glimmer-1.5** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **Ornn | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-28 and 2026-12-29
+- **Featherless | z-ai/glm-5.2** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-28 and 2026-12-29
+- **Google | google/gemini-2.5-pro-preview-06-05** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-28 and 2026-12-29 [safety-retention]
+- **Inworld | qwen/qwen4-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-28 and 2026-12-29
+- **Perplexity | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-28 and 2026-12-29
+- **Perplexity | perplexity/pplx-decider-flash-v1.2** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-28 and 2026-12-29
+- **PrimaLabs | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-28 and 2026-12-29
+- **Cloudflare | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-28 and 2026-12-29
+- **Venice | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-28 and 2026-12-29
+
 ## 2026-12-28
 
 - **Featherless | tencent/hy4.1-flash** gained ZDR eligibility between 2026-12-27 and 2026-12-28
