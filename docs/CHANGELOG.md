@@ -3,6 +3,20 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-30
+
+- **Doubleword | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-29 and 2026-12-30
+- **Modal | moonshotai/kimi-k3.2-flash** gained ZDR eligibility between 2026-12-29 and 2026-12-30
+- **PrimaLabs | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-29 and 2026-12-30
+- **Reka | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-29 and 2026-12-30
+- **Venice | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-29 and 2026-12-30
+- **DekaLLM | qwen/qwen4-35b-a3b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-29 and 2026-12-30
+- **Ornn | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-29 and 2026-12-30
+- **Ornn | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-29 and 2026-12-30
+- **Ornn | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-29 and 2026-12-30
+- **Morph | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-29 and 2026-12-30
+- **PrimeIntellect | deepseek/deepseek-v4.1-flash** changed endpoint variants between 2026-12-29 and 2026-12-30
+
 ## 2026-12-29
 
 - **CoreWeave | thinkingmachines/inkling-2-small** gained ZDR eligibility between 2026-12-28 and 2026-12-29
