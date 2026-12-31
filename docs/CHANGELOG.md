@@ -3,6 +3,17 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2026-12-31
+
+- **Fireworks | nvidia/nemotron-3.5-super-vl** gained ZDR eligibility between 2026-12-30 and 2026-12-31
+- **Inworld | qwen/qwen3.8-27b** gained ZDR eligibility between 2026-12-30 and 2026-12-31
+- **Ornn | z-ai/glm-5.3-flash** gained ZDR eligibility between 2026-12-30 and 2026-12-31
+- **Perplexity | deepseek/deepseek-v4.1-flash** gained ZDR eligibility between 2026-12-30 and 2026-12-31
+- **Krea | deepseek/deepseek-v4.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-30 and 2026-12-31
+- **PrimaLabs | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-30 and 2026-12-31
+- **PrimaLabs | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-30 and 2026-12-31
+- **Relace | deepseek/deepseek-v4-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-30 and 2026-12-31
+
 ## 2026-12-30
 
 - **Doubleword | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-29 and 2026-12-30

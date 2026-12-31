@@ -51453,5 +51453,121 @@
    "PrimeIntellect | deepseek/deepseek-v4.1-flash-20260910"
   ],
   "variants_lost": []
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "model_base": "nvidia/nemotron-3.5-super-vl",
+  "provider": "Fireworks",
+  "route_key": "Fireworks | nvidia/nemotron-3.5-super-vl",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Fireworks | nvidia/nemotron-3.5-super-vl-20261015"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "model_base": "qwen/qwen3.8-27b",
+  "provider": "Inworld",
+  "route_key": "Inworld | qwen/qwen3.8-27b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Inworld | qwen/qwen3.8-27b-20260814"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "model_base": "z-ai/glm-5.3-flash",
+  "provider": "Ornn",
+  "route_key": "Ornn | z-ai/glm-5.3-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Ornn | z-ai/glm-5.3-flash-20260826"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Perplexity",
+  "route_key": "Perplexity | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Perplexity | deepseek/deepseek-v4.1-flash-20261214"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4.1-flash",
+  "provider": "Krea",
+  "route_key": "Krea | deepseek/deepseek-v4.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Krea | deepseek/deepseek-v4.1-flash-20261214"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "amazon/ergo-1.0",
+  "provider": "PrimaLabs",
+  "route_key": "PrimaLabs | amazon/ergo-1.0",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "PrimaLabs | amazon/ergo-1.0-20261201"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.4",
+  "provider": "PrimaLabs",
+  "route_key": "PrimaLabs | z-ai/glm-5.4",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "PrimaLabs | z-ai/glm-5.4-20261202"
+  ]
+ },
+ {
+  "between": [
+   "2026-12-30T03:32:13Z",
+   "2026-12-31T03:39:11Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "deepseek/deepseek-v4-pro",
+  "provider": "Relace",
+  "route_key": "Relace | deepseek/deepseek-v4-pro",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Relace | deepseek/deepseek-v4-pro-20260423"
+  ]
  }
 ]
