@@ -3,6 +3,21 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2027-01-01
+
+- **DekaLLM | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **DigitalOcean | moonshotai/kimi-k3.2-flash** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **Doubleword | qwen/qwen3-vl-235b-a22b-instruct** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **Fireworks | moonshotai/kimi-k3.2-flash** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **Inworld | deepseek/deepseek-v3.2** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **PrimaLabs | z-ai/glm-5.4** gained ZDR eligibility between 2026-12-31 and 2027-01-01
+- **Azure | microsoft/mai-voice-2** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-31 and 2027-01-01
+- **Azure | microsoft/mai-voice-2-flash** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-31 and 2027-01-01
+- **DeepInfra | microsoft/phi-4** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-31 and 2027-01-01
+- **Inworld | qwen/qwen3.8-27b** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-31 and 2027-01-01
+- **Mistral | mistralai/codestral-2508** dropped from the ZDR list (model absent from the catalog in the nearest catalog observation) between 2026-12-31 and 2027-01-01
+- **Ornn | z-ai/glm-5.3-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2026-12-31 and 2027-01-01
+
 ## 2026-12-31
 
 - **Fireworks | nvidia/nemotron-3.5-super-vl** gained ZDR eligibility between 2026-12-30 and 2026-12-31

@@ -1,5 +1,5 @@
 {
- "captured_at": "2026-12-31T03:39:11Z",
+ "captured_at": "2027-01-01T03:46:39Z",
  "source": "live",
  "route_count": 839,
  "routes": [
@@ -568,24 +568,6 @@
    "model_base": "microsoft/mai-transcribe-2.5",
    "variants": [
     "Azure | microsoft/mai-transcribe-2.5-20261203"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Azure | microsoft/mai-voice-2",
-   "provider": "Azure",
-   "model_base": "microsoft/mai-voice-2",
-   "variants": [
-    "Azure | microsoft/mai-voice-2"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Azure | microsoft/mai-voice-2-flash",
-   "provider": "Azure",
-   "model_base": "microsoft/mai-voice-2-flash",
-   "variants": [
-    "Azure | microsoft/mai-voice-2-flash-20260723"
    ],
    "safety_retention": false
   },
@@ -2214,15 +2196,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "DeepInfra | microsoft/phi-4",
-   "provider": "DeepInfra",
-   "model_base": "microsoft/phi-4",
-   "variants": [
-    "DeepInfra | microsoft/phi-4"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "DeepInfra | minimax/minimax-m3",
    "provider": "DeepInfra",
    "model_base": "minimax/minimax-m3",
@@ -2880,6 +2853,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "DekaLLM | qwen/qwen4-35b-a3b",
+   "provider": "DekaLLM",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "DekaLLM | qwen/qwen4-35b-a3b-20261203"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "DekaLLM | z-ai/glm-5.3-flash",
    "provider": "DekaLLM",
    "model_base": "z-ai/glm-5.3-flash",
@@ -2950,6 +2932,15 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "DigitalOcean | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "DigitalOcean | moonshotai/kimi-k3.2-flash",
+   "provider": "DigitalOcean",
+   "model_base": "moonshotai/kimi-k3.2-flash",
+   "variants": [
+    "DigitalOcean | moonshotai/kimi-k3.2-flash-20261221"
    ],
    "safety_retention": false
   },
@@ -3050,6 +3041,15 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "Doubleword | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Doubleword | qwen/qwen3-vl-235b-a22b-instruct",
+   "provider": "Doubleword",
+   "model_base": "qwen/qwen3-vl-235b-a22b-instruct",
+   "variants": [
+    "Doubleword | qwen/qwen3-vl-235b-a22b-instruct"
    ],
    "safety_retention": false
   },
@@ -3421,6 +3421,15 @@
    "model_base": "moonshotai/kimi-k3.1-pro",
    "variants": [
     "Fireworks | moonshotai/kimi-k3.1-pro-20261023"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Fireworks | moonshotai/kimi-k3.2-flash",
+   "provider": "Fireworks",
+   "model_base": "moonshotai/kimi-k3.2-flash",
+   "variants": [
+    "Fireworks | moonshotai/kimi-k3.2-flash-20261221"
    ],
    "safety_retention": false
   },
@@ -4275,6 +4284,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Inworld | deepseek/deepseek-v3.2",
+   "provider": "Inworld",
+   "model_base": "deepseek/deepseek-v3.2",
+   "variants": [
+    "Inworld | deepseek/deepseek-v3.2-20251201"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Inworld | deepseek/deepseek-v4-pro",
    "provider": "Inworld",
    "model_base": "deepseek/deepseek-v4-pro",
@@ -4398,15 +4416,6 @@
    "model_base": "meta/muse-glimmer-1.5",
    "variants": [
     "Inworld | meta/muse-glimmer-1.5-20261218"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Inworld | qwen/qwen3.8-27b",
-   "provider": "Inworld",
-   "model_base": "qwen/qwen3.8-27b",
-   "variants": [
-    "Inworld | qwen/qwen3.8-27b-20260814"
    ],
    "safety_retention": false
   },
@@ -4696,15 +4705,6 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Mistral | deepseek/deepseek-v4.1-flash-20261017"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Mistral | mistralai/codestral-2508",
-   "provider": "Mistral",
-   "model_base": "mistralai/codestral-2508",
-   "variants": [
-    "Mistral | mistralai/codestral-2508"
    ],
    "safety_retention": false
   },
@@ -5730,15 +5730,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Ornn | z-ai/glm-5.3-flash",
-   "provider": "Ornn",
-   "model_base": "z-ai/glm-5.3-flash",
-   "variants": [
-    "Ornn | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Parasail | baai/bge-m3",
    "provider": "Parasail",
    "model_base": "baai/bge-m3",
@@ -6416,6 +6407,15 @@
    "model_base": "xiaomi/mimo-v2.6-pro",
    "variants": [
     "PrimaLabs | xiaomi/mimo-v2.6-pro-20260921"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "PrimaLabs | z-ai/glm-5.4",
+   "provider": "PrimaLabs",
+   "model_base": "z-ai/glm-5.4",
+   "variants": [
+    "PrimaLabs | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
