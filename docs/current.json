@@ -1,7 +1,7 @@
 {
- "captured_at": "2027-01-01T03:46:39Z",
+ "captured_at": "2027-01-02T03:56:12Z",
  "source": "live",
- "route_count": 839,
+ "route_count": 837,
  "routes": [
   {
    "route_key": "Amazon Bedrock | amazon/ergo-1.0",
@@ -2999,15 +2999,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Doubleword | amazon/ergo-1.0",
-   "provider": "Doubleword",
-   "model_base": "amazon/ergo-1.0",
-   "variants": [
-    "Doubleword | amazon/ergo-1.0-20261201"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Doubleword | deepseek/deepseek-v4-flash",
    "provider": "Doubleword",
    "model_base": "deepseek/deepseek-v4-flash",
@@ -3027,24 +3018,6 @@
    "safety_retention": false
   },
   {
-   "route_key": "Doubleword | minimax/minimax-m3.1-flash",
-   "provider": "Doubleword",
-   "model_base": "minimax/minimax-m3.1-flash",
-   "variants": [
-    "Doubleword | minimax/minimax-m3.1-flash-20261019"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Doubleword | moonshotai/kimi-k3.1-pro",
-   "provider": "Doubleword",
-   "model_base": "moonshotai/kimi-k3.1-pro",
-   "variants": [
-    "Doubleword | moonshotai/kimi-k3.1-pro-20261023"
-   ],
-   "safety_retention": false
-  },
-  {
    "route_key": "Doubleword | qwen/qwen3-vl-235b-a22b-instruct",
    "provider": "Doubleword",
    "model_base": "qwen/qwen3-vl-235b-a22b-instruct",
@@ -3059,6 +3032,15 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "Doubleword | qwen/qwen3.8-27b-20260814"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "Doubleword | qwen/qwen4-35b-a3b",
+   "provider": "Doubleword",
+   "model_base": "qwen/qwen4-35b-a3b",
+   "variants": [
+    "Doubleword | qwen/qwen4-35b-a3b-20261203"
    ],
    "safety_retention": false
   },
@@ -3086,15 +3068,6 @@
    "model_base": "z-ai/glm-5.3-flash",
    "variants": [
     "Doubleword | z-ai/glm-5.3-flash-20260826"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Doubleword | z-ai/glm-5.4",
-   "provider": "Doubleword",
-   "model_base": "z-ai/glm-5.4",
-   "variants": [
-    "Doubleword | z-ai/glm-5.4-20261202"
    ],
    "safety_retention": false
   },
@@ -4308,15 +4281,6 @@
    "model_base": "deepseek/deepseek-v4.1-flash",
    "variants": [
     "Inworld | deepseek/deepseek-v4.1-flash-20261214"
-   ],
-   "safety_retention": false
-  },
-  {
-   "route_key": "Inworld | google/gemma-4-26b-a4b-it",
-   "provider": "Inworld",
-   "model_base": "google/gemma-4-26b-a4b-it",
-   "variants": [
-    "Inworld | google/gemma-4-26b-a4b-it-20260403"
    ],
    "safety_retention": false
   },
@@ -5730,6 +5694,15 @@
    "safety_retention": false
   },
   {
+   "route_key": "Ornn | z-ai/glm-5.3-flash",
+   "provider": "Ornn",
+   "model_base": "z-ai/glm-5.3-flash",
+   "variants": [
+    "Ornn | z-ai/glm-5.3-flash-20260826"
+   ],
+   "safety_retention": false
+  },
+  {
    "route_key": "Parasail | baai/bge-m3",
    "provider": "Parasail",
    "model_base": "baai/bge-m3",
@@ -6874,6 +6847,15 @@
    "model_base": "qwen/qwen3.8-27b",
    "variants": [
     "River | qwen/qwen3.8-27b-20260814"
+   ],
+   "safety_retention": false
+  },
+  {
+   "route_key": "River | river/river-1-base",
+   "provider": "River",
+   "model_base": "river/river-1-base",
+   "variants": [
+    "River | river/river-1-base-20261231"
    ],
    "safety_retention": false
   },

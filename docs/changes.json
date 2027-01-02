@@ -51743,5 +51743,122 @@
   "variants_lost": [
    "Ornn | z-ai/glm-5.3-flash-20260826"
   ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "model_base": "qwen/qwen4-35b-a3b",
+  "provider": "Doubleword",
+  "route_key": "Doubleword | qwen/qwen4-35b-a3b",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Doubleword | qwen/qwen4-35b-a3b-20261203"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "model_base": "z-ai/glm-5.3-flash",
+  "provider": "Ornn",
+  "route_key": "Ornn | z-ai/glm-5.3-flash",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "Ornn | z-ai/glm-5.3-flash-20260826"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "model_base": "river/river-1-base",
+  "provider": "River",
+  "route_key": "River | river/river-1-base",
+  "safety_retention": false,
+  "type": "route_added",
+  "variants_gained": [
+   "River | river/river-1-base-20261231"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "amazon/ergo-1.0",
+  "provider": "Doubleword",
+  "route_key": "Doubleword | amazon/ergo-1.0",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Doubleword | amazon/ergo-1.0-20261201"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "minimax/minimax-m3.1-flash",
+  "provider": "Doubleword",
+  "route_key": "Doubleword | minimax/minimax-m3.1-flash",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Doubleword | minimax/minimax-m3.1-flash-20261019"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "moonshotai/kimi-k3.1-pro",
+  "provider": "Doubleword",
+  "route_key": "Doubleword | moonshotai/kimi-k3.1-pro",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Doubleword | moonshotai/kimi-k3.1-pro-20261023"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "z-ai/glm-5.4",
+  "provider": "Doubleword",
+  "route_key": "Doubleword | z-ai/glm-5.4",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Doubleword | z-ai/glm-5.4-20261202"
+  ]
+ },
+ {
+  "between": [
+   "2027-01-01T03:46:39Z",
+   "2027-01-02T03:56:12Z"
+  ],
+  "cause": "endpoint_retired",
+  "model_base": "google/gemma-4-26b-a4b-it",
+  "provider": "Inworld",
+  "route_key": "Inworld | google/gemma-4-26b-a4b-it",
+  "safety_retention": false,
+  "type": "route_removed",
+  "variants_lost": [
+   "Inworld | google/gemma-4-26b-a4b-it-20260403"
+  ]
  }
 ]

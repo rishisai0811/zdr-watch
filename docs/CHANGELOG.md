@@ -3,6 +3,17 @@
 Each entry is dated to the window between two observations of OpenRouter's
 published ZDR endpoint list. See README.md for what this can and cannot show.
 
+## 2027-01-02
+
+- **Doubleword | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2027-01-01 and 2027-01-02
+- **Ornn | z-ai/glm-5.3-flash** gained ZDR eligibility between 2027-01-01 and 2027-01-02
+- **River | river/river-1-base** gained ZDR eligibility between 2027-01-01 and 2027-01-02
+- **Doubleword | amazon/ergo-1.0** dropped from the ZDR list (provider did not serve the model at check time) between 2027-01-01 and 2027-01-02
+- **Doubleword | minimax/minimax-m3.1-flash** dropped from the ZDR list (provider did not serve the model at check time) between 2027-01-01 and 2027-01-02
+- **Doubleword | moonshotai/kimi-k3.1-pro** dropped from the ZDR list (provider did not serve the model at check time) between 2027-01-01 and 2027-01-02
+- **Doubleword | z-ai/glm-5.4** dropped from the ZDR list (provider did not serve the model at check time) between 2027-01-01 and 2027-01-02
+- **Inworld | google/gemma-4-26b-a4b-it** dropped from the ZDR list (provider did not serve the model at check time) between 2027-01-01 and 2027-01-02
+
 ## 2027-01-01
 
 - **DekaLLM | qwen/qwen4-35b-a3b** gained ZDR eligibility between 2026-12-31 and 2027-01-01
